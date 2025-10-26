@@ -1,0 +1,3227 @@
+[07/10/23, 7:04:31 AM] Plain Akshay Gitam 🏫: ‎Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+[11/10/23, 10:30:32 AM] Plain Akshay Gitam 🏫: Hii zoel
+[11/10/23, 10:30:41 AM] Joel💲: Hello
+[11/10/23, 10:30:44 AM] Joel💲: Bro
+[11/10/23, 10:30:45 AM] Plain Akshay Gitam 🏫: Come to our room
+[11/10/23, 10:30:52 AM] Plain Akshay Gitam 🏫: In 401
+[11/10/23, 10:30:53 AM] Joel💲: Room no?
+[11/10/23, 10:30:56 AM] Joel💲: Okay
+[29/10/23, 10:32:46 PM] Plain Akshay Gitam 🏫: ‎Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+[20/11/23, 3:25:07 PM] Plain Akshay Gitam 🏫: #include <stdio.h>
+
+int add(int a, int b) {
+    while (b != 0) {
+        int carry = a & b;   // Calculate the common set bits of a and b
+        a = a ^ b;           // Sum of bits of a and b without considering carry
+        b = carry << 1;      // Carry is shifted by one position to the left
+    }
+    return a;
+}
+
+int main() {
+    int num1, num2;
+
+    // Input two integers
+    printf("Enter two integers: ");
+    scanf("%d %d", &num1, &num2);
+
+    // Output the sum
+    printf("Sum: %d\n", add(num1, num2));
+
+    return 0;
+}
+‎[21/11/23, 6:47:31 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[21/11/23, 6:47:32 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[22/11/23, 9:11:13 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[22/11/23, 9:11:13 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[22/11/23, 9:11:14 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[22/11/23, 9:11:14 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[22/11/23, 9:11:14 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[24/11/23, 3:34:27 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[24/11/23, 3:34:27 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[24/11/23, 3:34:57 PM] Plain Akshay Gitam 🏫: Quiz 6th
+[24/11/23, 4:17:48 PM] Joel💲: 4out of 4?
+[24/11/23, 4:21:26 PM] Plain Akshay Gitam 🏫: Yeah bro
+[25/11/23, 1:05:53 PM] Plain Akshay Gitam 🏫: include <stdio.h>
+
+// Function to calculate the sum of digits using pointers
+int sumOfDigits(int *num) {
+    int sum = 0;
+
+    // Iterate through each digit of the number
+    while (*num != 0) {
+        sum += *num % 10;  // Add the last digit to the sum
+        *num /= 10;        // Move to the next digit
+    }
+
+    return sum;
+}
+
+int main() {
+    int number;
+
+    // Input the number
+    printf("Enter the number\n");
+    scanf("%d", &number);
+
+    // Calculate the sum of digits using the function
+    int result = sumOfDigits(&number);
+
+    // Display the result
+    printf("Sum=%d\n", result);
+
+    return 0;
+}
+‎[25/11/23, 7:26:16 PM] Joel💲: ug_programs_of_gst-gss-gsb-gshss-i_semester_regular_examinations_timetable-nov-dec-2023 (1).pdf • ‎1 page ‎document omitted
+‎[25/11/23, 7:27:05 PM] Joel💲: Mid1-KCET, MID2 exam.pdf • ‎2 pages ‎document omitted
+‎[26/11/23, 9:45:32 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[26/11/23, 9:46:18 AM] Joel💲: What's this?
+[26/11/23, 9:50:13 AM] Plain Akshay Gitam 🏫: Physics imp questions
+‎[27/11/23, 12:09:44 AM] Joel💲: New Doc 11-24-2023 16.30.pdf • ‎12 pages ‎document omitted
+[27/11/23, 12:20:41 AM] Joel💲: Who said exam will be in Moodle?
+[27/11/23, 12:20:52 AM] Joel💲: How did u confirm?
+[27/11/23, 12:44:34 AM] Plain Akshay Gitam 🏫: Nikhil said
+[27/11/23, 1:41:28 PM] Joel💲: Photo send kar
+[27/11/23, 1:52:38 PM] Joel💲: Be photo send kar re
+‎[27/11/23, 1:56:34 PM] Plain Akshay Gitam 🏫: DocScanner 27-Nov-2023 1-47 pm.pdf • ‎1 page ‎document omitted
+‎[28/11/23, 10:00:24 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 10:00:24 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 6:41:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 6:41:05 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 6:41:05 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 8:59:03 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 8:59:03 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 8:59:03 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 8:59:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 8:59:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 8:59:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 8:59:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 8:59:05 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 10:05:52 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/11/23, 10:19:32 PM] Joel💲: Adobe Scan 28 Nov 2023 (2).pdf • ‎2 pages ‎document omitted
+[28/11/23, 11:01:55 PM] Plain Akshay Gitam 🏫: "City's flair, village's flair, life's uniqueness everywhere."
+[28/11/23, 11:22:49 PM] Plain Akshay Gitam 🏫: Vocabulary in context:
+I moved slowly and quietly to avoid being noticed up to the back door. Avoiding by moving
+quickly. some of the animals that might give me away: Eric the goat;
+Wylie, Trousers and Bo, the sheep; Murdoch, Pugsley, Benny and Nellie, the dogs; and Foster,
+the galah; while Don Carlos, the Arab stallion, snickered and eyed me cautiously as I eased
+open the door. At the end of the corridor, my mother was sitting in the kitchen with a cup of
+coffee. She
+turned and stared. And gazed fixedly and intently at something.. And carried on staring.
+Then her jaw really did drop. And after
+that, there was some running and hugging and tears, and I thought: the 13,000 miles to
+Australia
+is a very long way to go to surprise your mother, but worth it.
+One night I helped Johnny with his homework, then, furnished with weapons. with a torch and
+camera, we went wombat-hunting. The stars were so bright it was like walking below a floodlit
+colander.
+We disturbed kangaroos and cows (which I mistook for aliens; easily done) but wombats
+remained difficult to catch . After about an hour of my brother helping me over fences and
+saying things
+like, 'If you see a snake, keep perfectly still’.
+We sat on a boulder for a rest There was a making a soft noise a few feet away. I aimed the
+lens infinite in the right direction and shot. While I betted that I hadn't, we walked at a slow back
+to the house
+via the dam, where tiny wombat footprints could be seen in the mud..
+‎[28/11/23, 11:56:48 PM] Plain Akshay Gitam 🏫: reflective report  (1).pdf • ‎2 pages ‎document omitted
+‎[28/11/23, 11:58:14 PM] Plain Akshay Gitam 🏫: joel.pdf • ‎1 page ‎document omitted
+‎[29/11/23, 8:09:32 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[29/11/23, 9:05:34 PM] Plain Akshay Gitam 🏫: DocScanner 29 Nov 2023 8-02 pm.pdf • ‎6 pages ‎document omitted
+‎[29/11/23, 9:09:12 PM] Plain Akshay Gitam 🏫: math.pdf • ‎10 pages ‎document omitted
+‎[29/11/23, 9:12:19 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[29/11/23, 9:13:38 PM] Joel💲: Akshay Gopi ko pucha kya?
+[29/11/23, 9:13:45 PM] Joel💲: Importance kya to
+[29/11/23, 9:14:01 PM] Plain Akshay Gitam 🏫: Nhi abhi puchtaa
+[29/11/23, 9:14:14 PM] Joel💲: Jaldi puch
+[29/11/23, 9:14:28 PM] Joel💲: Bata kya hai kya nahe
+‎[29/11/23, 9:33:36 PM] Plain Akshay Gitam 🏫: MATH-1011 Several variable Calculus- Model paper solutions.pdf • ‎13 pages ‎document omitted
+‎[29/11/23, 9:33:36 PM] Plain Akshay Gitam 🏫: QUESTION_BANK_SeVC.pdf • ‎3 pages ‎document omitted
+‎[29/11/23, 9:33:36 PM] Plain Akshay Gitam 🏫: SEVERAL VARIABLES MID.pdf • ‎6 pages ‎document omitted
+[29/11/23, 9:39:50 PM] Joel💲: Bey kya padna bey
+[29/11/23, 9:40:51 PM] Joel💲: Kuch samaj ney ara
+‎[29/11/23, 9:43:47 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[29/11/23, 9:43:47 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[29/11/23, 9:44:01 PM] Plain Akshay Gitam 🏫: Stokes theorem
+[29/11/23, 9:44:09 PM] Plain Akshay Gitam 🏫: Greens theorem
+[29/11/23, 9:44:29 PM] Plain Akshay Gitam 🏫: In this two one will come fix
+[29/11/23, 9:44:39 PM] Joel💲: Only 5 marks
+[29/11/23, 9:44:58 PM] Plain Akshay Gitam 🏫: Yeah🥲
+‎[30/11/23, 6:57:28 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[30/11/23, 6:57:49 PM] Joel💲: 🤣🤣🤣
+[30/11/23, 6:57:56 PM] Joel💲: Bey kya hai
+[30/11/23, 6:58:18 PM] Plain Akshay Gitam 🏫: Tujhe kya dekhra wo haii😅
+[30/11/23, 6:58:37 PM] Joel💲: Yaken nahe hora rey
+[30/11/23, 6:58:41 PM] Joel💲: Question paper?
+‎[30/11/23, 7:12:12 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/11/23, 7:12:13 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/11/23, 7:12:13 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/11/23, 7:12:13 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/11/23, 7:12:13 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/11/23, 7:56:47 PM] Plain Akshay Gitam 🏫: joel.pdf • ‎1 page ‎document omitted
+‎[30/11/23, 8:33:51 PM] Plain Akshay Gitam 🏫: Important Question.docx • ‎1 page ‎document omitted
+[03/12/23, 9:04:16 AM] Joel💲: Send answers bro
+[03/12/23, 7:21:04 PM] Joel💲: Importance send kar
+‎[03/12/23, 7:23:02 PM] Plain Akshay Gitam 🏫: mathhieeez.pdf • ‎10 pages ‎document omitted
+‎[03/12/23, 9:11:56 PM] Plain Akshay Gitam 🏫: joell.pdf • ‎1 page ‎document omitted
+[03/12/23, 9:45:03 PM] Plain Akshay Gitam 🏫: Send maado
+[03/12/23, 9:45:10 PM] Plain Akshay Gitam 🏫: Video's
+[03/12/23, 9:47:19 PM] Joel💲: Which videos
+[03/12/23, 9:47:48 PM] Plain Akshay Gitam 🏫: Stokes and greens theorem video's
+[03/12/23, 9:48:19 PM] Joel💲: https://youtube.com/playlist?list=PLU6SqdYcYsfJz9FAzbgocIjlkw4NXAar-&feature=shared
+‎[03/12/23, 11:50:05 PM] Joel💲: ‎image omitted
+‎[03/12/23, 11:50:37 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[05/12/23, 7:39:51 PM] Plain Akshay Gitam 🏫: https://drive.google.com/file/d/1BTI--bFh45xCmlDr0XtIumeAugQrp-5t/view?usp=drivesdk
+‎[06/12/23, 11:52:48 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[06/12/23, 11:53:28 AM] Joel💲: 513
+‎[06/12/23, 1:21:36 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[07/12/23, 1:12:38 PM] Joel💲: ‎image omitted
+[08/12/23, 5:23:04 PM] Joel💲: Kaha hai?
+[08/12/23, 5:23:54 PM] Plain Akshay Gitam 🏫: Room mein re bhai
+[08/12/23, 5:28:13 PM] Joel💲: Kya be problem nahe hova na.
+[08/12/23, 5:28:15 PM] Joel💲: ?
+[08/12/23, 5:28:32 PM] Plain Akshay Gitam 🏫: Nhi hua sub thik hai
+[08/12/23, 5:28:57 PM] Joel💲: Dono sath hai?
+[08/12/23, 5:29:06 PM] Plain Akshay Gitam 🏫: Haa
+[08/12/23, 5:29:14 PM] Joel💲: Teek hai
+[08/12/23, 5:29:28 PM] Plain Akshay Gitam 🏫: Hmm
+[11/12/23, 9:52:39 AM] Joel💲: Bro what's ur English Mark's
+[11/12/23, 1:33:15 PM] Plain Akshay Gitam 🏫: 64
+[11/12/23, 1:33:24 PM] Plain Akshay Gitam 🏫: And yours?
+[11/12/23, 3:44:32 PM] Joel💲: 70
+[14/12/23, 11:10:56 AM] Joel💲: I have registered course for signals and systems
+[14/12/23, 11:10:56 AM] Joel💲: No seat left
+[14/12/23, 11:10:56 AM] Joel💲: Register fast for signals and systems
+[15/12/23, 2:36:31 PM] Plain Akshay Gitam 🏫: Hii
+[15/12/23, 2:36:40 PM] Joel💲: Bey
+[15/12/23, 2:36:43 PM] Joel💲: Jaldi
+[15/12/23, 2:36:43 PM] Plain Akshay Gitam 🏫: Konsa course liya?
+[15/12/23, 2:36:49 PM] Joel💲: Change karrr
+[15/12/23, 2:37:00 PM] Plain Akshay Gitam 🏫: Konsa lena be
+[15/12/23, 2:37:04 PM] Joel💲: Physiology main seat Kali hai dekk
+[15/12/23, 2:37:09 PM] Plain Akshay Gitam 🏫: Haa
+[15/12/23, 2:37:11 PM] Plain Akshay Gitam 🏫: Ruk
+[15/12/23, 2:37:14 PM] Joel💲: Kishan vo lera
+[15/12/23, 2:37:20 PM] Joel💲: Main sociology leya
+[15/12/23, 2:37:53 PM] Joel💲: 20 seats hai dekk
+[15/12/23, 2:37:47 PM] Plain Akshay Gitam 🏫: Introduction to physiology
+[15/12/23, 2:38:00 PM] Joel💲: I think so i didn't see
+[15/12/23, 2:38:01 PM] Plain Akshay Gitam 🏫: Or social physiology
+[15/12/23, 2:38:04 PM] Joel💲: Ask to kishan
+[15/12/23, 2:38:09 PM] Joel💲: U both talk
+[15/12/23, 2:38:12 PM] Plain Akshay Gitam 🏫: Un kidar hai
+[15/12/23, 2:38:17 PM] Joel💲: Home
+[15/12/23, 2:38:19 PM] Plain Akshay Gitam 🏫: Tu konsa kiya be
+[15/12/23, 2:38:21 PM] Joel💲: Call kar usko
+[15/12/23, 2:38:24 PM] Joel💲: Jaldi
+[15/12/23, 2:38:26 PM] Plain Akshay Gitam 🏫: Utna bol
+[15/12/23, 2:38:32 PM] Plain Akshay Gitam 🏫: ..
+[15/12/23, 2:38:38 PM] Joel💲: Signals and systems change kar
+[15/12/23, 2:38:43 PM] Joel💲: Full paper integration
+[15/12/23, 2:38:47 PM] Joel💲: 5 marks
+[15/12/23, 2:38:57 PM] Joel💲: Itseems
+[15/12/23, 2:39:01 PM] Joel💲: Sociology
+[15/12/23, 2:39:10 PM] Plain Akshay Gitam 🏫: Thik hai
+[15/12/23, 2:45:32 PM] Plain Akshay Gitam 🏫: Bro but kishan is telling that he wants animal and physiology
+[15/12/23, 2:45:48 PM] Joel💲: Bro don't choose language because that mam
+[15/12/23, 2:45:48 PM] Joel💲: Is very strict i Heard
+[15/12/23, 2:48:55 PM] Plain Akshay Gitam 🏫: Bro social physiology sahi hai na
+[15/12/23, 2:48:57 PM] Plain Akshay Gitam 🏫: ??
+[15/12/23, 2:54:13 PM] Joel💲: Ha kya toh le
+[15/12/23, 2:54:25 PM] Joel💲: Lekin signal and systems nakko
+[15/12/23, 2:54:25 PM] Plain Akshay Gitam 🏫: Tu konsa kiya?
+[15/12/23, 2:54:28 PM] Joel💲: Sociology
+[15/12/23, 2:54:33 PM] Joel💲: Introduction to
+[15/12/23, 2:54:54 PM] Plain Akshay Gitam 🏫: Cancel kar sakte ?
+[15/12/23, 2:54:56 PM] Plain Akshay Gitam 🏫: Abhii
+[15/12/23, 2:55:03 PM] Joel💲: Bey remove kar
+[15/12/23, 2:55:10 PM] Joel💲: Usko select karke
+[15/12/23, 2:55:17 PM] Plain Akshay Gitam 🏫: Nhi aara option
+‎[15/12/23, 2:55:22 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[15/12/23, 2:55:27 PM] Plain Akshay Gitam 🏫: Dek aisa batara?
+[15/12/23, 2:55:30 PM] Plain Akshay Gitam 🏫: Bataraa
+[15/12/23, 2:55:42 PM] Joel💲: Kishan ka be same ara
+[15/12/23, 2:55:44 PM] Joel💲: Be
+[15/12/23, 2:55:48 PM] Joel💲: Try kar
+[15/12/23, 2:55:53 PM] Plain Akshay Gitam 🏫: Ha be kya karna bol
+[15/12/23, 2:56:12 PM] Plain Akshay Gitam 🏫: Wo sociology mein kitne haii?
+[15/12/23, 2:56:16 PM] Plain Akshay Gitam 🏫: Seats
+[15/12/23, 2:56:23 PM] Joel💲: 0 i think so
+[15/12/23, 2:56:36 PM] Joel💲: U take physiology
+[15/12/23, 2:56:45 PM] Plain Akshay Gitam 🏫: Kya hai be
+[15/12/23, 2:56:49 PM] Plain Akshay Gitam 🏫: Pahle bolna n
+[15/12/23, 2:57:00 PM] Joel💲: Biology
+[15/12/23, 2:57:04 PM] Joel💲: Similar
+[15/12/23, 2:57:08 PM] Joel💲: U search in Google
+[15/12/23, 2:57:20 PM] Plain Akshay Gitam 🏫: Yeah!!
+[15/12/23, 2:57:30 PM] Joel💲: Ha
+[15/12/23, 3:04:53 PM] Joel💲: Once u login in windows
+[15/12/23, 3:05:29 PM] Joel💲: Before that logout from all devices
+[15/12/23, 3:05:38 PM] Plain Akshay Gitam 🏫: I don't have ans laptop right now
+[15/12/23, 3:05:45 PM] Joel💲: 🙆🏻‍♂️
+[15/12/23, 3:05:52 PM] Joel💲: Kya toh try kar Rey
+[15/12/23, 3:05:58 PM] Joel💲: Fail hota
+[15/12/23, 3:05:59 PM] Plain Akshay Gitam 🏫: Haa
+[15/12/23, 3:06:10 PM] Plain Akshay Gitam 🏫: Bhai sun
+[15/12/23, 3:06:16 PM] Joel💲: Ha
+[15/12/23, 3:06:17 PM] Plain Akshay Gitam 🏫: Mein social physiology liya??
+[15/12/23, 3:06:21 PM] Plain Akshay Gitam 🏫: Chalta na
+[15/12/23, 3:06:34 PM] Plain Akshay Gitam 🏫: Signal and systems nikala
+[15/12/23, 3:06:44 PM] Joel💲: Signal and systems toh nahe leya na?
+[15/12/23, 3:06:55 PM] Plain Akshay Gitam 🏫: Nhi
+[15/12/23, 3:06:59 PM] Joel💲: Fir tell hai
+[15/12/23, 3:07:04 PM] Joel💲: 👍🏻
+[15/12/23, 3:07:30 PM] Plain Akshay Gitam 🏫: Wo kishan ka puch toh hua kya
+[15/12/23, 3:07:42 PM] Joel💲: Nahe huva reu
+[15/12/23, 3:08:03 PM] Plain Akshay Gitam 🏫: Un konsa liya?
+‎[17/12/23, 9:56:30 PM] Joel💲: ‎image omitted
+‎[17/12/23, 9:56:30 PM] Joel💲: ‎image omitted
+‎[17/12/23, 9:56:30 PM] Joel💲: ‎image omitted
+‎[18/12/23, 11:01:46 PM] Joel💲: ‎image omitted
+[20/12/23, 2:02:12 AM] Joel💲: Inform me if any quiz is there
+[20/12/23, 9:30:01 AM] Plain Akshay Gitam 🏫: Okay bro
+[21/12/23, 9:51:29 AM] Joel💲: Bey
+[21/12/23, 9:51:31 AM] Joel💲: Akshay
+[21/12/23, 9:52:28 AM] Joel💲: unlogoko mai nahe arah bolke boleto un galat samjaj Rey
+‎[04/01/24, 7:50:56 PM] Joel💲: ‎image omitted
+[04/01/24, 7:51:40 PM] Plain Akshay Gitam 🏫: Kab ka aa
+[04/01/24, 7:51:56 PM] Plain Akshay Gitam 🏫: Pahle diye na wo hai ky?
+[04/01/24, 7:52:06 PM] Joel💲: I don't know
+[04/01/24, 7:53:36 PM] Plain Akshay Gitam 🏫: Tujhe kon send karre aa
+[04/01/24, 7:53:47 PM] Joel💲: Varma
+‎[10/01/24, 12:43:10 PM] Joel💲: ‎image omitted
+[10/01/24, 12:44:21 PM] Joel💲: Correct hai na?
+[10/01/24, 12:46:10 PM] Plain Akshay Gitam 🏫: Ha correct hai
+‎[10/01/24, 5:57:31 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/01/24, 5:57:31 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/01/24, 5:57:32 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/01/24, 5:57:32 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/01/24, 5:57:32 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/01/24, 5:57:33 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/01/24, 5:57:33 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/01/24, 5:57:33 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[10/01/24, 5:58:05 PM] Joel💲: Kya hai
+[10/01/24, 6:01:13 PM] Plain Akshay Gitam 🏫: Kya ki hai mujhe bhi aaya isliye forward kiya😅
+[10/01/24, 6:08:15 PM] Joel💲: Bee kya ke cse assignment deye te
+[10/01/24, 6:45:38 PM] Plain Akshay Gitam 🏫: Haa shayad
+[10/01/24, 6:45:59 PM] Joel💲: Puch
+[10/01/24, 6:46:01 PM] Joel💲: Ke
+[10/01/24, 6:46:02 PM] Joel💲: Bata
+[10/01/24, 6:46:06 PM] Joel💲: Likengay
+[10/01/24, 6:48:45 PM] Plain Akshay Gitam 🏫: Haa
+[11/01/24, 3:39:44 PM] Plain Akshay Gitam 🏫: Jeol ..
+[11/01/24, 3:39:51 PM] Plain Akshay Gitam 🏫: Rac aaya be
+[11/01/24, 3:40:21 PM] Plain Akshay Gitam 🏫: S6 31
+‎[11/01/24, 9:21:56 PM] Plain Akshay Gitam 🏫: Akshay Jadhav Ticket .pdf • ‎2 pages ‎document omitted
+[11/01/24, 9:27:32 PM] Plain Akshay Gitam 🏫: Sunn mein check karaya idar tera naam akshay hai bol
+[11/01/24, 9:27:32 PM] Plain Akshay Gitam 🏫: Okay
+[11/01/24, 9:28:18 PM] Joel💲: Ok 👍🏻
+[11/01/24, 10:23:15 PM] Joel💲: Diya ko pata chal Gaya kya?
+[11/01/24, 10:25:29 PM] Plain Akshay Gitam 🏫: Ha shayad.. bhaii 😅
+[11/01/24, 10:25:42 PM] Joel💲: 😂
+[11/01/24, 10:29:50 PM] Plain Akshay Gitam 🏫: Haa 😁
+[11/01/24, 10:39:38 PM] Joel💲: Yaha kals hai
+[11/01/24, 10:39:43 PM] Joel💲: Aata toh aah
+‎[20/01/24, 4:09:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[20/01/24, 4:09:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[20/01/24, 4:09:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[20/01/24, 4:09:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[20/01/24, 4:09:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[20/01/24, 4:09:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[29/01/24, 9:41:10 AM] Joel💲: ‎image omitted
+‎[29/01/24, 3:00:07 PM] Joel💲: ‎image omitted
+‎[29/01/24, 3:00:07 PM] Joel💲: ‎image omitted
+‎[30/01/24, 10:09:49 AM] Joel💲: ‎image omitted
+‎[30/01/24, 10:09:49 AM] Joel💲: ‎image omitted
+‎[05/02/24, 7:54:05 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[05/02/24, 5:27:38 PM] Plain Akshay Gitam 🏫: 2 mark question
+[05/02/24, 5:27:38 PM] Plain Akshay Gitam 🏫: Priming and foaming
+[05/02/24, 5:27:39 PM] Plain Akshay Gitam 🏫: Bioler internal treatment to protect the boiler
+[05/02/24, 5:27:58 PM] Plain Akshay Gitam 🏫: Osmosis  5m
+[05/02/24, 5:27:58 PM] Plain Akshay Gitam 🏫: Advantages and disadvantage of RO method
+[05/02/24, 5:27:58 PM] Plain Akshay Gitam 🏫: Difference between cell and battery
+[05/02/24, 5:27:59 PM] Plain Akshay Gitam 🏫: Difference between primary and secondary battery
+[05/02/24, 5:27:59 PM] Plain Akshay Gitam 🏫: Anything about electrochemical cell we should write below things:
+What is electrochemical cell?
+Characteristics of electrochemical cell?
+‎[05/02/24, 5:28:35 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[05/02/24, 5:28:35 PM] Plain Akshay Gitam 🏫: this questions  r same but I typed my frnd wrote in paper
+[05/02/24, 5:29:50 PM] Plain Akshay Gitam 🏫: above questions same in this paper
+‎[05/02/24, 8:19:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[05/02/24, 8:19:05 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[09/02/24, 8:54:06 PM] Joel💲: Clad test attend Kiya?
+[09/02/24, 8:55:32 PM] Plain Akshay Gitam 🏫: Ha
+[09/02/24, 8:55:34 PM] Plain Akshay Gitam 🏫: Kiya
+[09/02/24, 8:55:40 PM] Joel💲: Answers
+[09/02/24, 8:55:43 PM] Joel💲: Send kar
+[09/02/24, 8:56:10 PM] Plain Akshay Gitam 🏫: Son 
+Uncle
+41
+52
+100
+[09/02/24, 8:56:18 PM] Joel💲: 😂
+[09/02/24, 8:56:21 PM] Joel💲: Sure?
+[09/02/24, 8:56:23 PM] Joel💲: Kya
+[09/02/24, 8:56:41 PM] Joel💲: Same question sabko?
+[09/02/24, 9:27:22 PM] Plain Akshay Gitam 🏫: Ha
+[09/02/24, 9:27:27 PM] Plain Akshay Gitam 🏫: 😅
+[09/02/24, 9:36:03 PM] Joel💲: Screenshot Lena kya?
+[09/02/24, 9:36:14 PM] Plain Akshay Gitam 🏫: Nhi
+[09/02/24, 9:36:34 PM] Plain Akshay Gitam 🏫: Teri marji mein toh nhi liya
+[09/02/24, 9:38:31 PM] Joel💲: Ok
+‎[13/02/24, 4:20:59 PM] Joel💲: ‎video omitted
+‎[13/02/24, 4:21:13 PM] Joel💲: ‎image omitted
+‎[13/02/24, 4:21:13 PM] Joel💲: ‎image omitted
+[15/02/24, 8:51:28 AM] Joel💲: If ur in English class put my attendance
+[15/02/24, 9:01:10 AM] Plain Akshay Gitam 🏫: Reg no?
+[15/02/24, 9:01:27 AM] Plain Akshay Gitam 🏫: Fast..
+[15/02/24, 9:27:42 AM] Joel💲: 7198
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 14 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 19 v1     _.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 16 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 11 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 12 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 13 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 7 v2.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 9 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 10 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 8 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 15 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 6 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 2 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 4 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 3 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 5 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 1 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 17 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 18 v1.f3d ‎document omitted
+‎[19/02/24, 10:04:45 PM] Joel💲: EVPR Sketch 21 v1.f3d ‎document omitted
+‎[19/02/24, 10:09:18 PM] Joel💲: EVPR Sketch 20 v2.f3d ‎document omitted
+[29/02/24, 7:51:17 PM] Joel💲: Kya hua
+[29/02/24, 7:51:18 PM] Joel💲: English
+[07/03/24, 11:05:29 AM] Joel💲: IMPORTANT NOTICE
+
+Greetings from Rinex
+
+Dear Students this is to inform you that your jan batch classes are going to start from tomorrow (05/01/2024) .
+Hope you all have access to your dashboard.
+
+Your Time Table and Live Class Links are updated in your dashboard .
+
+Attendance will be compulsory to receive your certificates.
+
+Dashboard link. https://rinex-s-school.thinkific.com/users/sign_in
+ (reply hi to active the link)
+
+For any Queries kindly text us on 
++917892745201
+
+THANK YOU
+[07/03/24, 7:39:28 PM] Joel💲: Hello
+[07/03/24, 8:01:08 PM] Joel💲: Athu ruk
+[11/03/24, 10:44:50 AM] Joel💲: Tera konsa coach hai?
+[11/03/24, 11:21:37 AM] Plain Akshay Gitam 🏫: Rac mila bro S5 39
+[11/03/24, 11:32:30 AM] Joel💲: S8 55
+[11/03/24, 8:56:22 PM] Plain Akshay Gitam 🏫: Hey bro
+[11/03/24, 8:56:27 PM] Plain Akshay Gitam 🏫: Mein nhi ara
+[11/03/24, 8:56:33 PM] Plain Akshay Gitam 🏫: Thursday aara
+[11/03/24, 8:56:45 PM] Joel💲: Tik hai
+‎[19/03/24, 9:43:49 AM] Joel💲: Bench Vise - EVPR.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: Cam and Follower - EVPR.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 20.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 19.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 18.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 14.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 23.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 16.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 5.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 2.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 4.2.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 24.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 21.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 26.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 13.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 1.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 11.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 6.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 17.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 3.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 2D-7 v2.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 2D-5 v2.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: 2D-12 v2.f3d ‎document omitted
+‎[19/03/24, 9:43:49 AM] Joel💲: ROBOTIC GRIPPER NEW v41.f3d ‎document omitted
+[22/03/24, 8:04:32 PM] Joel💲: Bej bay
+‎[22/03/24, 8:04:34 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[22/03/24, 8:05:57 PM] Joel💲: Bai
+[22/03/24, 8:05:58 PM] Joel💲: Pakka
+[22/03/24, 8:05:59 PM] Joel💲: Na
+[22/03/24, 8:06:02 PM] Joel💲: Submit karu
+[22/03/24, 8:06:05 PM] Joel💲: ?
+[22/03/24, 8:06:17 PM] Plain Akshay Gitam 🏫: Ha be
+[22/03/24, 8:06:20 PM] Joel💲: Hmm
+‎[23/03/24, 4:41:19 PM] Plain Akshay Gitam 🏫: 4818268998.pdf • ‎2 pages ‎document omitted
+‎[23/03/24, 11:59:54 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:54 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:54 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:55 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:56 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:56 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:56 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:56 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:56 PM] Joel💲: ‎image omitted
+‎[23/03/24, 11:59:56 PM] Joel💲: ‎image omitted
+‎[24/03/24, 12:35:16 PM] Joel💲: 4510529287.pdf • ‎3 pages ‎document omitted
+[24/03/24, 1:29:29 PM] Joel💲: Send maths assignment
+‎[24/03/24, 1:30:12 PM] Plain Akshay Gitam 🏫: DocScanner 22 Mar 2024 9-34 pm.pdf • ‎14 pages ‎document omitted
+[24/03/24, 1:30:23 PM] Joel💲: Discrete
+[24/03/24, 1:30:32 PM] Plain Akshay Gitam 🏫: Afterwards
+[24/03/24, 1:30:45 PM] Joel💲: When bhai
+[24/03/24, 1:30:50 PM] Joel💲: Today last date
+[24/03/24, 1:31:13 PM] Joel💲: Send kar bhai 😭
+[24/03/24, 1:31:52 PM] Plain Akshay Gitam 🏫: Ok bhaiii I'll send as soon as possible if i get 🫣
+[24/03/24, 1:32:12 PM] Joel💲: Ask someone
+[24/03/24, 1:38:45 PM] Plain Akshay Gitam 🏫: Ok bro
+‎[24/03/24, 2:05:17 PM] Plain Akshay Gitam 🏫: DocScanner 24 Mar 2024 1-52 pm.pdf • ‎5 pages ‎document omitted
+‎[26/03/24, 8:30:32 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:33 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:33 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:33 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:34 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:34 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:34 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:34 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:35 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:35 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:30:35 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[26/03/24, 8:33:20 PM] Joel💲: Who sent?
+[26/03/24, 8:33:37 PM] Plain Akshay Gitam 🏫: I 😁
+[26/03/24, 8:34:03 PM] Joel💲: Bol bay
+[26/03/24, 8:34:20 PM] Plain Akshay Gitam 🏫: Me send kiya be
+[26/03/24, 8:34:44 PM] Joel💲: Tereko kon beje
+[26/03/24, 8:34:56 PM] Plain Akshay Gitam 🏫: Merko me hi bheja
+[26/03/24, 8:35:03 PM] Plain Akshay Gitam 🏫: 😁
+[26/03/24, 8:35:07 PM] Joel💲: Bol bay
+[26/03/24, 8:35:11 PM] Joel💲: Pakka kya
+[26/03/24, 8:35:16 PM] Joel💲: Kal ka questions
+[26/03/24, 8:35:26 PM] Plain Akshay Gitam 🏫: 100%
+[26/03/24, 8:35:37 PM] Plain Akshay Gitam 🏫: Full 30  out of 30😅
+[26/03/24, 8:35:52 PM] Joel💲: Sachhe bol😭
+[26/03/24, 8:35:58 PM] Joel💲: I'm going to read that
+[26/03/24, 8:36:00 PM] Joel💲: Soo
+[26/03/24, 8:36:13 PM] Plain Akshay Gitam 🏫: Sachi be🥲🥺
+[26/03/24, 8:36:21 PM] Joel💲: 🥹
+[26/03/24, 8:36:26 PM] Plain Akshay Gitam 🏫: 😁😅
+[26/03/24, 8:36:29 PM] Joel💲: Hmm
+[26/03/24, 8:36:36 PM] Plain Akshay Gitam 🏫: Indu send ki isliye tujhe bheja
+[26/03/24, 8:36:49 PM] Plain Akshay Gitam 🏫: 5 marks questions ke answers hai wo
+‎[26/03/24, 8:37:18 PM] Plain Akshay Gitam 🏫: Unit_3_0ec2a55d0481324ce865dd2b35d5d6e5.pdf • ‎13 pages ‎document omitted
+‎[26/03/24, 8:37:18 PM] Plain Akshay Gitam 🏫: Unit-4-Corrosion_2b92110b215154a57b8ad80d395f7e35.pdf • ‎15 pages ‎document omitted
+‎[26/03/24, 8:37:18 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[26/03/24, 8:37:19 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[26/03/24, 8:37:31 PM] Plain Akshay Gitam 🏫: Questions hai dek bhai
+[26/03/24, 8:37:56 PM] Joel💲: Okok
+[26/03/24, 9:36:43 PM] Joel💲: Send if u have previous year paper
+‎[27/03/24, 8:53:47 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:47 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:47 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:48 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:48 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:48 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:49 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:49 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:49 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:49 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:50 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:50 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:50 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:51 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:51 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:51 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:52 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:52 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:52 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:53 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:53 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:53 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[27/03/24, 8:53:54 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[27/03/24, 8:54:26 AM] Plain Akshay Gitam 🏫: 2marks
+[27/03/24, 8:57:45 AM] Joel💲: 👍🏻👍🏻
+‎[27/03/24, 9:52:26 AM] Joel💲: Module-2-Dr.SMP-Corrosion-and-Metal-Finishing-Final.pdf • ‎10 pages ‎document omitted
+[27/03/24, 12:32:13 PM] Joel💲: Bai
+[27/03/24, 12:32:31 PM] Joel💲: A section kon hai bhai?
+[27/03/24, 12:33:18 PM] Joel💲: Puch question paper Mila kya
+[27/03/24, 12:33:50 PM] Joel💲: Hello
+[27/03/24, 12:34:12 PM] Plain Akshay Gitam 🏫: Kon bhi nhi hai
+[27/03/24, 12:34:34 PM] Plain Akshay Gitam 🏫: A section ke
+[27/03/24, 12:34:47 PM] Joel💲: Enough bat kare
+[27/03/24, 12:34:52 PM] Joel💲: Esliye pucha
+[27/03/24, 12:35:33 PM] Joel💲: Enu*
+[27/03/24, 12:35:34 PM] Plain Akshay Gitam 🏫: Haa kya
+[27/03/24, 12:35:37 PM] Joel💲: Ha
+[27/03/24, 12:35:55 PM] Plain Akshay Gitam 🏫: Chod bhai apun kitna padhe utna likh le aayinge
+[27/03/24, 12:36:01 PM] Joel💲: Thika
+[27/03/24, 12:36:07 PM] Plain Akshay Gitam 🏫: Ab kuch nhi kar sakte 🥺
+[27/03/24, 12:38:53 PM] Joel💲: Haaaaaaaaaaaaa
+‎[28/03/24, 9:33:42 PM] Plain Akshay Gitam 🏫: Descrete assignment 2 Sets.pdf • ‎5 pages ‎document omitted
+‎[28/03/24, 10:02:34 PM] Joel💲: assignment 2 discrete joel.pdf • ‎5 pages ‎document omitted
+[28/03/24, 10:02:38 PM] Joel💲: Resend kar
+[28/03/24, 10:03:51 PM] Joel💲: Bhai
+‎[28/03/24, 10:04:48 PM] Plain Akshay Gitam 🏫: assignment 2 discrete joel.pdf • ‎5 pages ‎document omitted
+[28/03/24, 10:05:12 PM] Plain Akshay Gitam 🏫: Itna jaldi likha bhi
+[28/03/24, 10:05:13 PM] Plain Akshay Gitam 🏫: ??
+[28/03/24, 10:05:17 PM] Plain Akshay Gitam 🏫: 😱
+[28/03/24, 10:05:33 PM] Joel💲: 😁
+[29/03/24, 4:07:10 PM] Plain Akshay Gitam 🏫: Undirected :- True
+Rooted :- False
+‎[29/03/24, 4:11:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[30/03/24, 11:28:59 AM] Plain Akshay Gitam 🏫: 17/20
+[30/03/24, 11:40:06 AM] Joel💲: Tq
+[30/03/24, 11:40:56 AM] Plain Akshay Gitam 🏫: Keep it with you
+[30/03/24, 11:41:08 AM] Joel💲: Why🥲
+[30/03/24, 11:41:11 AM] Plain Akshay Gitam 🏫: 😑
+[30/03/24, 11:41:21 AM] Plain Akshay Gitam 🏫: No need of tq bro
+[30/03/24, 11:41:32 AM] Joel💲: Okok🙂👍🏻
+[30/03/24, 11:41:44 AM] Plain Akshay Gitam 🏫: Kabhi aara?
+[30/03/24, 11:41:54 AM] Joel💲: Tuesday 🌅
+[30/03/24, 11:42:03 AM] Plain Akshay Gitam 🏫: Wahhhhhhhhhhhhhhhhhhh
+[30/03/24, 11:42:08 AM] Joel💲: 😄
+[30/03/24, 11:42:08 AM] Plain Akshay Gitam 🏫: Chemistry??????
+[30/03/24, 11:42:17 AM] Plain Akshay Gitam 🏫: Mummy called
+[30/03/24, 11:42:19 AM] Plain Akshay Gitam 🏫: I'll text you later
+[30/03/24, 11:42:22 AM] Joel💲: Okk
+[30/03/24, 12:04:57 PM] Plain Akshay Gitam 🏫: Hey bro
+[30/03/24, 12:14:08 PM] Joel💲: Yeah bro
+[30/03/24, 12:18:59 PM] Plain Akshay Gitam 🏫: Bro i have 5 quizzes left of clad I'll send you few  questions you send answers
+[30/03/24, 12:19:22 PM] Plain Akshay Gitam 🏫: Because it's time limit quize that's why
+[30/03/24, 12:19:44 PM] Plain Akshay Gitam 🏫: I'll call you when Iam attending
+[30/03/24, 12:21:05 PM] Plain Akshay Gitam 🏫: If you are free then you send answers
+[30/03/24, 12:22:17 PM] Joel💲: Okok
+[30/03/24, 12:22:18 PM] Joel💲: Bro
+‎[30/03/24, 4:05:17 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:10:58 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:10:58 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:10:59 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:10:59 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:10:59 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:03 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:03 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:05 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:06 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:07 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:07 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:07 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:08 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:08 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:09 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:09 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:09 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:10 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:10 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:11:10 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[30/03/24, 4:11:42 PM] Plain Akshay Gitam 🏫: 10-20 kar
+[30/03/24, 4:13:46 PM] Joel💲: 22= 140
+[30/03/24, 4:14:00 PM] Plain Akshay Gitam 🏫: Ok
+[30/03/24, 4:14:32 PM] Joel💲: ‎You deleted this message.
+[30/03/24, 4:15:21 PM] Joel💲: 21= 4
+[30/03/24, 4:16:03 PM] Joel💲: 22=140
+[30/03/24, 4:16:45 PM] Joel💲: 20=b option
+[30/03/24, 4:18:37 PM] Joel💲: 8= D option
+[30/03/24, 4:19:50 PM] Joel💲: Question 5 d option
+[30/03/24, 4:20:23 PM] Joel💲: Question 1 = c
+[30/03/24, 4:21:22 PM] Joel💲: 24= b
+[30/03/24, 4:23:35 PM] Joel💲: 4 is c
+[30/03/24, 4:24:34 PM] Joel💲: 3 is b
+[30/03/24, 4:25:04 PM] Joel💲: 9 is d
+[30/03/24, 4:25:41 PM] Joel💲: 11 is c
+[30/03/24, 4:25:59 PM] Joel💲: ‎You deleted this message.
+[30/03/24, 4:26:23 PM] Joel💲: 12 is a
+[30/03/24, 4:26:54 PM] Joel💲: 13 is b
+[30/03/24, 4:27:21 PM] Joel💲: 14 is d
+[30/03/24, 4:27:46 PM] Joel💲: 15 is d
+[30/03/24, 4:28:21 PM] Joel💲: 16 is d
+[30/03/24, 4:28:48 PM] Joel💲: 17 is a
+[30/03/24, 4:29:25 PM] Joel💲: 23 is b
+[30/03/24, 4:29:43 PM] Plain Akshay Gitam 🏫: Quiz Over Joel ThankYou
+[30/03/24, 4:29:52 PM] Plain Akshay Gitam 🏫: Next I'll send
+[30/03/24, 4:30:11 PM] Plain Akshay Gitam 🏫: To only do 15-25
+[30/03/24, 4:30:15 PM] Plain Akshay Gitam 🏫: Noww
+[30/03/24, 4:30:20 PM] Joel💲: Okay
+‎[30/03/24, 4:34:00 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:00 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:00 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[30/03/24, 4:34:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[30/03/24, 4:36:06 PM] Joel💲: 20 is a
+[30/03/24, 4:37:03 PM] Joel💲: 24 is b
+[30/03/24, 4:37:31 PM] Joel💲: 25 is b
+[30/03/24, 4:38:37 PM] Joel💲: 19 is c
+[30/03/24, 4:39:30 PM] Joel💲: 17 is d
+[30/03/24, 4:40:13 PM] Joel💲: 16 is d
+[30/03/24, 4:40:44 PM] Joel💲: 22 is c
+[30/03/24, 4:42:03 PM] Joel💲: 18 a
+[30/03/24, 4:42:20 PM] Joel💲: Remaining 2 I'm not getting
+[30/03/24, 4:42:38 PM] Plain Akshay Gitam 🏫: ok
+‎[03/04/24, 1:36:56 PM] Joel💲: Mid term sociology Joel.pdf • ‎1 page ‎document omitted
+‎[03/04/24, 1:36:56 PM] Joel💲: Class presentation sociology Joel.pdf • ‎1 page ‎document omitted
+‎[03/04/24, 1:36:56 PM] Joel💲: Class test sociology Joel.pdf • ‎1 page ‎document omitted
+[03/04/24, 1:37:26 PM] Joel💲: Resend
+‎[03/04/24, 1:48:50 PM] Plain Akshay Gitam 🏫: Mid term sociology Joel.pdf • ‎1 page ‎document omitted
+‎[03/04/24, 1:48:51 PM] Plain Akshay Gitam 🏫: Class presentation sociology Joel.pdf • ‎1 page ‎document omitted
+‎[03/04/24, 1:48:51 PM] Plain Akshay Gitam 🏫: Class test sociology Joel.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:02 AM] Joel💲: Question 2a.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:02 AM] Joel💲: Question 2b.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:02 AM] Joel💲: Question 4b.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:03 AM] Joel💲: Question 1b.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:03 AM] Joel💲: Question 1a.pdf • ‎2 pages ‎document omitted
+‎[05/04/24, 10:05:03 AM] Joel💲: Question 4a.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:42 AM] Plain Akshay Gitam 🏫: Question 2a.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:42 AM] Plain Akshay Gitam 🏫: Question 2b.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:43 AM] Plain Akshay Gitam 🏫: Question 4b.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:43 AM] Plain Akshay Gitam 🏫: Question 1b.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:05:43 AM] Plain Akshay Gitam 🏫: Question 1a.pdf • ‎2 pages ‎document omitted
+‎[05/04/24, 10:15:37 AM] Joel💲: Question 4a.pdf • ‎1 page ‎document omitted
+‎[05/04/24, 10:16:09 AM] Plain Akshay Gitam 🏫: Question 4a.pdf • ‎1 page ‎document omitted
+[05/04/24, 12:07:13 PM] Plain Akshay Gitam 🏫: Room no.
+[05/04/24, 12:07:16 PM] Plain Akshay Gitam 🏫: ??
+[05/04/24, 12:07:28 PM] Joel💲: 215
+[05/04/24, 12:07:31 PM] Joel💲: Vb
+[05/04/24, 12:07:40 PM] Joel💲: I kept my phone near mams table
+‎[05/04/24, 9:26:30 PM] Plain Akshay Gitam 🏫: ‎audio omitted
+‎[05/04/24, 9:26:38 PM] Plain Akshay Gitam 🏫: ‎audio omitted
+‎[05/04/24, 9:26:51 PM] Plain Akshay Gitam 🏫: ‎audio omitted
+‎[05/04/24, 9:28:05 PM] Joel💲: ‎image omitted
+‎[05/04/24, 9:28:06 PM] Joel💲: ‎image omitted
+‎[05/04/24, 9:39:04 PM] Joel💲: ‎audio omitted
+[07/04/24, 12:29:05 AM] Joel💲: ‎You deleted this message.
+[07/04/24, 12:29:10 AM] Joel💲: Resend
+[07/04/24, 4:14:02 PM] Plain Akshay Gitam 🏫: Answer?
+[07/04/24, 4:16:29 PM] Joel💲: 😒
+[07/04/24, 4:16:33 PM] Joel💲: 0
+[07/04/24, 4:17:22 PM] Plain Akshay Gitam 🏫: Answers pucha marks nhi
+[07/04/24, 4:18:49 PM] Plain Akshay Gitam 🏫: 😑
+[07/04/24, 4:18:58 PM] Plain Akshay Gitam 🏫: Let it bro
+[07/04/24, 4:19:00 PM] Plain Akshay Gitam 🏫: Tysm
+[07/04/24, 4:19:03 PM] Plain Akshay Gitam 🏫: 👍🏻
+[07/04/24, 4:19:19 PM] Joel💲: 😏
+[07/04/24, 4:19:33 PM] Joel💲: group me kon puche
+[07/04/24, 4:24:15 PM] Plain Akshay Gitam 🏫: Nhi mlm me exit hua
+[07/04/24, 4:25:36 PM] Joel💲: Kuy bai
+[07/04/24, 4:27:51 PM] Plain Akshay Gitam 🏫: Answers?
+[07/04/24, 4:28:04 PM] Joel💲: Both true
+[07/04/24, 4:28:13 PM] Joel💲: Where is sumit
+[07/04/24, 4:28:22 PM] Plain Akshay Gitam 🏫: Idk
+[07/04/24, 4:28:28 PM] Joel💲: Okay
+[07/04/24, 4:29:41 PM] Plain Akshay Gitam 🏫: Submit kiya?
+[07/04/24, 4:30:38 PM] Joel💲: Yes
+[07/04/24, 4:30:58 PM] Plain Akshay Gitam 🏫: Ok
+[07/04/24, 4:32:31 PM] Plain Akshay Gitam 🏫: Thank you
+[07/04/24, 4:33:19 PM] Joel💲: 😊
+[07/04/24, 4:33:28 PM] Joel💲: Koe bat nahi
+‎[09/04/24, 6:44:22 PM] Plain Akshay Gitam 🏫: Akshay (1).pdf • ‎7 pages ‎document omitted
+‎[19/04/24, 7:37:03 AM] Joel💲: ‎image omitted
+[19/04/24, 7:37:44 AM] Joel💲: It's not German it's Russia
+‎[30/04/24, 7:13:33 AM] Joel💲: DOC-20240327-WA0025. • ‎10 pages ‎document omitted
+[30/04/24, 7:13:38 AM] Joel💲: All r there in this
+[30/04/24, 7:16:05 AM] Plain Akshay Gitam 🏫: Bhej
+[20/06/24, 4:28:47 PM] Joel💲: Bhai ‎<This message was edited>
+[20/06/24, 4:29:14 PM] Joel💲: Registration kab hai?
+[20/06/24, 4:29:36 PM] Plain Akshay Gitam 🏫: 24 shay bhai
+[20/06/24, 4:29:44 PM] Joel💲: Ok bhai
+[20/06/24, 4:29:59 PM] Plain Akshay Gitam 🏫: Mein call karta tujhe
+[20/06/24, 4:30:21 PM] Plain Akshay Gitam 🏫: Agar kuch change hua toh
+[20/06/24, 4:30:48 PM] Joel💲: Ok
+‎[24/06/24, 11:16:48 AM] Joel💲: ‎image omitted
+‎[24/06/24, 11:16:48 AM] Joel💲: ‎image omitted
+‎[24/06/24, 11:16:48 AM] Joel💲: ‎image omitted
+‎[24/06/24, 11:19:34 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[25/06/24, 10:49:03 AM] Joel💲: ‎You deleted this message.
+[28/06/24, 7:02:29 PM] Joel💲: 1,40 fee everything we have to pay in college
+[28/06/24, 7:04:17 PM] Plain Akshay Gitam 🏫: You can pay now also by online payment
+[28/06/24, 7:04:47 PM] Joel💲: Or government fee we should pay separately in bank through challan
+[28/06/24, 7:05:18 PM] Plain Akshay Gitam 🏫: For us na?
+[28/06/24, 7:05:43 PM] Plain Akshay Gitam 🏫: Or new addmission?
+[28/06/24, 7:06:13 PM] Joel💲: For us
+[28/06/24, 7:06:28 PM] Plain Akshay Gitam 🏫: Direct we have to pay
+[28/06/24, 7:07:02 PM] Joel💲: Ok
+[28/06/24, 7:07:04 PM] Plain Akshay Gitam 🏫: There's option in Gpay (gitam pay) see
+[28/06/24, 7:07:15 PM] Joel💲: We can't pay in installments?
+[28/06/24, 7:07:24 PM] Plain Akshay Gitam 🏫: Login with Gpay
+[28/06/24, 7:07:39 PM] Joel💲: Okay
+[28/06/24, 7:07:55 PM] Plain Akshay Gitam 🏫: We can pay in two installments sem wise
+[28/06/24, 7:08:01 PM] Joel💲: Hmm
+[28/06/24, 7:08:02 PM] Joel💲: Ok
+[28/06/24, 7:08:14 PM] Plain Akshay Gitam 🏫: Okay bro
+‎[28/06/24, 7:09:58 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[28/06/24, 7:10:35 PM] Joel💲: Only 2 options
+[28/06/24, 7:10:47 PM] Plain Akshay Gitam 🏫: Yeah bro
+[28/06/24, 7:10:50 PM] Joel💲: Okok
+[28/06/24, 7:12:16 PM] Plain Akshay Gitam 🏫: Bro with  installments you be paying extra 3 thousand something
+[28/06/24, 7:13:10 PM] Plain Akshay Gitam 🏫: If you pay annual means you have to pay 1,39
+[28/06/24, 7:13:14 PM] Joel💲: 71589 +71589
+[28/06/24, 7:13:25 PM] Plain Akshay Gitam 🏫: Yeahh
+[28/06/24, 7:13:28 PM] Joel💲: Okk
+[28/06/24, 7:14:07 PM] Plain Akshay Gitam 🏫: Ok
+[05/07/24, 7:14:17 AM] Plain Akshay Gitam 🏫: Harish srivastava -223
+[05/07/24, 7:14:27 AM] Plain Akshay Gitam 🏫: Swastika jain -416
+[05/07/24, 7:15:45 AM] Plain Akshay Gitam 🏫: Arjun KP -426
+‎[08/07/24, 9:51:18 AM] Joel💲: ‎image omitted
+‎[08/07/24, 9:51:18 AM] Joel💲: ‎image omitted
+‎[09/07/24, 6:58:36 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[09/07/24, 8:02:03 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[09/07/24, 8:02:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[09/07/24, 8:02:04 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[09/07/24, 10:21:28 PM] Plain Akshay Gitam 🏫: Bro
+[09/07/24, 10:21:36 PM] Joel💲: Ha
+[09/07/24, 10:21:37 PM] Plain Akshay Gitam 🏫: Send kar na
+[09/07/24, 10:21:43 PM] Joel💲: Ja be
+[09/07/24, 10:21:53 PM] Plain Akshay Gitam 🏫: 😒
+[09/07/24, 10:21:57 PM] Joel💲: Hmm
+[09/07/24, 10:22:05 PM] Plain Akshay Gitam 🏫: Bade log ba
+[09/07/24, 10:22:46 PM] Joel💲: Nahe bai
+[09/07/24, 10:22:52 PM] Joel💲: Last 2 nahi kara
+[09/07/24, 10:22:56 PM] Plain Akshay Gitam 🏫: Paise wale
+[09/07/24, 10:23:02 PM] Joel💲: Ruff book mai lika dek
+[09/07/24, 10:23:08 PM] Plain Akshay Gitam 🏫: Chalta
+[09/07/24, 10:23:25 PM] Plain Akshay Gitam 🏫: Okay sir
+[09/07/24, 10:23:38 PM] Joel💲: Beju?
+[09/07/24, 10:23:49 PM] Joel💲: Wo 2 kar de bhai
+[09/07/24, 10:23:53 PM] Plain Akshay Gitam 🏫: Ha ba don
+[09/07/24, 10:24:21 PM] Joel💲: Zindagi bar sukarguzar rahunga
+[09/07/24, 10:24:24 PM] Joel💲: Apka
+[09/07/24, 10:25:14 PM] Plain Akshay Gitam 🏫: Apka bhaiii
+‎[09/07/24, 10:25:35 PM] Joel💲: ‎image omitted
+‎[09/07/24, 10:25:48 PM] Joel💲: ‎image omitted
+[09/07/24, 10:25:56 PM] Joel💲: It's wrong or right I don't know
+[09/07/24, 10:26:02 PM] Joel💲: Once u cross check
+[09/07/24, 10:26:09 PM] Plain Akshay Gitam 🏫: Always right bro
+[09/07/24, 10:26:14 PM] Plain Akshay Gitam 🏫: You wrote that
+[09/07/24, 10:26:28 PM] Plain Akshay Gitam 🏫: How's it's possible to be wrong
+[09/07/24, 10:26:32 PM] Joel💲: Jande bhai
+[09/07/24, 10:26:40 PM] Joel💲: Tower to mat chadha
+[09/07/24, 10:26:55 PM] Joel💲: Nechay tek  hu ‎<This message was edited>
+[09/07/24, 10:27:22 PM] Plain Akshay Gitam 🏫: 😅
+[09/07/24, 10:27:32 PM] Joel💲: Poor in typing bro
+[09/07/24, 10:27:36 PM] Joel💲: Poor in Hindi bro
+[09/07/24, 10:27:47 PM] Plain Akshay Gitam 🏫: Noo bro I'm poor 🥲
+[09/07/24, 10:27:56 PM] Joel💲: Acch bahi
+[09/07/24, 10:28:10 PM] Joel💲: mazak
+[09/07/24, 10:28:28 PM] Plain Akshay Gitam 🏫: I'm poor in kannada and 100% poor in Telugu
+[09/07/24, 10:28:35 PM] Plain Akshay Gitam 🏫: 😅
+[09/07/24, 10:29:05 PM] Joel💲: Oooo
+[09/07/24, 10:29:25 PM] Joel💲: Bhai vo bej
+[09/07/24, 10:29:30 PM] Joel💲: 1st 3 question
+[09/07/24, 10:29:43 PM] Plain Akshay Gitam 🏫: Nhi kiya 🥲
+[09/07/24, 10:29:45 PM] Plain Akshay Gitam 🏫: Sry
+[09/07/24, 10:29:49 PM] Joel💲: 😒
+[09/07/24, 10:29:53 PM] Joel💲: Bej be aa
+[09/07/24, 10:30:22 PM] Plain Akshay Gitam 🏫: Kal subha class mein solve karke batata
+[09/07/24, 10:30:32 PM] Plain Akshay Gitam 🏫: Sachi bro
+[09/07/24, 10:30:40 PM] Joel💲: 🤦🏻‍♂️
+[09/07/24, 10:30:58 PM] Joel💲: Ek batt bhai
+[09/07/24, 10:32:12 PM] Plain Akshay Gitam 🏫: Bhai abhi soja
+[09/07/24, 10:32:21 PM] Plain Akshay Gitam 🏫: Kal subha likhta mein bhi
+[09/07/24, 10:32:28 PM] Plain Akshay Gitam 🏫: Good night 💤🌉😴
+[09/07/24, 10:32:59 PM] Joel💲: Bhai
+[09/07/24, 10:33:15 PM] Joel💲: .
+[09/07/24, 10:33:33 PM] Plain Akshay Gitam 🏫: Bolna
+[09/07/24, 10:33:42 PM] Joel💲: Kal class nahi hai bhai
+[09/07/24, 10:33:53 PM] Plain Akshay Gitam 🏫: 🤣
+[09/07/24, 10:34:01 PM] Joel💲: Ab tu gf see aramse batt kar👍🏻
+[09/07/24, 10:34:01 PM] Plain Akshay Gitam 🏫: Acha hua na
+[09/07/24, 10:34:14 PM] Plain Akshay Gitam 🏫: 🥲maza lera
+[09/07/24, 10:34:25 PM] Joel💲: Tera bee
+‎[09/07/24, 10:34:26 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[09/07/24, 10:34:28 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[09/07/24, 10:34:45 PM] Plain Akshay Gitam 🏫: Dek bro pintya ke sath baat karra
+[09/07/24, 10:34:47 PM] Plain Akshay Gitam 🏫: 🥲
+[09/07/24, 10:35:03 PM] Joel💲: Accha bahi
+[09/07/24, 10:35:17 PM] Joel💲: Bohot badhe galte karde
+[09/07/24, 10:35:19 PM] Joel💲: Sry bhai
+[09/07/24, 10:36:50 PM] Plain Akshay Gitam 🏫: Bhai sub choda bhai koi gf nhi hai subse dur hua
+[09/07/24, 10:36:55 PM] Plain Akshay Gitam 🏫: 🙏🏻🥲
+[09/07/24, 10:37:23 PM] Joel💲: 🙂ok bhai
+[09/07/24, 10:38:11 PM] Plain Akshay Gitam 🏫: Bhai kal konse konse classes hai dekhna
+[09/07/24, 10:39:21 PM] Joel💲: Tu dek le bhai
+[09/07/24, 10:39:28 PM] Joel💲: Mai tu soora dek
+[09/07/24, 10:39:42 PM] Plain Akshay Gitam 🏫: Mein bhi sora
+[09/07/24, 10:41:09 PM] Plain Akshay Gitam 🏫: Bhai
+[09/07/24, 10:41:31 PM] Plain Akshay Gitam 🏫: Kal veena RC ka class hai bhai 🥲
+[09/07/24, 10:43:31 PM] Joel💲: Ha na be😬
+[09/07/24, 10:43:43 PM] Joel💲: Bej bahi pir
+‎[10/07/24, 9:33:28 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/07/24, 9:33:29 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/07/24, 9:33:29 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/07/24, 9:33:30 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[10/07/24, 11:33:53 AM] Joel💲: It looks like you're trying to work on a program to multiply matrices in C. Here's a structured version of a simple matrix multiplication program:
+
+```c
+#include <stdio.h>
+
+#define MAX 10
+
+int main() {
+    int a[MAX][MAX], b[MAX][MAX], result[MAX][MAX];
+    int row1, col1, row2, col2;
+    int i, j, k;
+
+    // Input the dimensions of the first matrix
+    printf("Enter the number of rows and columns of the first matrix: ");
+    scanf("%d%d", &row1, &col1);
+
+    // Input the dimensions of the second matrix
+    printf("Enter the number of rows and columns of the second matrix: ");
+    scanf("%d%d", &row2, &col2);
+
+    // Check if matrices can be multiplied
+    if (col1 != row2) {
+        printf("Matrices cannot be multiplied.\n");
+        return 0;
+    }
+
+    // Input elements of the first matrix
+    printf("Enter the elements of the first matrix:\n");
+    for (i = 0; i < row1; i++) {
+        for (j = 0; j < col1; j++) {
+            scanf("%d", &a[i][j]);
+        }
+    }
+
+    // Input elements of the second matrix
+    printf("Enter the elements of the second matrix:\n");
+    for (i = 0; i < row2; i++) {
+        for (j = 0; j < col2; j++) {
+            scanf("%d", &b[i][j]);
+        }
+    }
+
+    // Initialize the result matrix to 0
+    for (i = 0; i < row1; i++) {
+        for (j = 0; j < col2; j++) {
+            result[i][j] = 0;
+        }
+    }
+
+    // Multiply the matrices
+    for (i = 0; i < row1; i++) {
+        for (j = 0; j < col2; j++) {
+            for (k = 0; k < col1; k++) {
+                result[i][j] += a[i][k] * b[k][j];
+            }
+        }
+    }
+
+    // Print the result matrix
+    printf("The resultant matrix is:\n");
+    for (i = 0; i < row1; i++) {
+        for (j = 0; j < col2; j++) {
+            printf("%d ", result[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+```
+
+This program does the following:
+1. Takes input for the number of rows and columns of two matrices.
+2. Checks if the matrices can be multiplied (the number of columns in the first matrix must equal the number of rows in the second matrix).
+3. Takes input for the elements of both matrices.
+4. Multiplies the matrices if possible.
+5. Outputs the resultant matrix.
+‎[10/07/24, 9:04:24 PM] Joel💲: ‎image omitted
+‎[10/07/24, 9:04:24 PM] Joel💲: ‎image omitted
+‎[10/07/24, 9:04:24 PM] Joel💲: ‎image omitted
+‎[10/07/24, 9:04:24 PM] Joel💲: ‎image omitted
+‎[10/07/24, 9:04:24 PM] Joel💲: ‎image omitted
+‎[10/07/24, 9:04:24 PM] Joel💲: ‎image omitted
+‎[10/07/24, 9:04:24 PM] Joel💲: ‎image omitted
+[10/07/24, 9:17:30 PM] Plain Akshay Gitam 🏫: bhai idar net bhi nhi chalra
+[10/07/24, 9:44:57 PM] Joel💲: Kk
+‎[10/07/24, 10:50:19 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/07/24, 10:50:20 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/07/24, 10:50:20 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[11/07/24, 8:14:31 PM] Joel💲: ‎image omitted
+‎[11/07/24, 8:14:31 PM] Joel💲: ‎image omitted
+‎[11/07/24, 8:14:31 PM] Joel💲: ‎image omitted
+‎[11/07/24, 8:14:31 PM] Joel💲: ‎image omitted
+‎[11/07/24, 8:14:31 PM] Joel💲: ‎image omitted
+‎[15/07/24, 9:25:28 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[15/07/24, 6:34:02 PM] Plain Akshay Gitam 🏫: Linear search ka program send kar
+[15/07/24, 6:35:39 PM] Joel💲: Bhai Tera Binary Search screenshot aur yeh screenshot alag hota bhai
+[15/07/24, 6:37:08 PM] Plain Akshay Gitam 🏫: Send kar mein uska dekh ke kuch alag karta hoon
+[15/07/24, 6:38:22 PM] Joel💲: ‎You deleted this message.
+[15/07/24, 6:39:46 PM] Joel💲: #include <stdio.h>
+
+int main() {
+    int arr[8] = {12, 18, 33, 46, 32, 16, 44, 99};
+    int find = 16;
+    int found = 0; // To keep track of whether the element is found or not
+
+    for (int i = 0; i < 8; i++) {
+        if (arr[i] == find) {
+            printf("Element found at position %d\n", i + 1);
+            found = 1;
+            break;
+        }
+    }
+
+    if (!found) {
+        printf("Element not found\n");
+    }
+
+    return 0;
+}
+[15/07/24, 6:39:57 PM] Joel💲: Laptop Mai dal output ka screenshot le
+[15/07/24, 6:41:36 PM] Joel💲: #include <stdio.h>
+
+int main() {
+    int arr[20] = {18, 30, 15, 70, 12};
+    int i, x, pos, n = 5;
+
+    printf("Array elements before insertion\n");
+    for(i = 0; i < n; i++) {
+        printf("%d\n", arr[i]);
+    }
+
+    x = 50;
+    pos = 4;
+    n++;
+
+    for (i = n - 1; i >= pos; i--) {
+        arr[i] = arr[i - 1];
+    }
+
+    arr[pos - 1] = x;
+
+    printf("Array elements after insertion\n");
+    for(i = 0; i < n; i++) {
+        printf("%d\n", arr[i]);
+    }
+
+    return 0;
+}
+[15/07/24, 6:59:43 PM] Plain Akshay Gitam 🏫: A wala run kiya
+‎[15/07/24, 6:59:44 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[15/07/24, 7:00:01 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[15/07/24, 7:00:33 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[15/07/24, 7:03:08 PM] Plain Akshay Gitam 🏫: Bhai 2 program hai kya
+[15/07/24, 7:03:09 PM] Plain Akshay Gitam 🏫: ?
+‎[15/07/24, 7:03:26 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[15/07/24, 10:16:36 PM] Joel💲: Hua?
+[15/07/24, 10:48:01 PM] Plain Akshay Gitam 🏫: Bhai bhohut time lagra isko solve karne
+[15/07/24, 10:48:15 PM] Joel💲: Ook
+‎[15/07/24, 10:48:26 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[15/07/24, 11:16:01 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[15/07/24, 11:16:02 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[15/07/24, 11:17:34 PM] Joel💲: Bhai
+[15/07/24, 11:17:39 PM] Joel💲: Aur ek hai
+[15/07/24, 11:18:12 PM] Plain Akshay Gitam 🏫: Octal to B,D,H ?
+[15/07/24, 11:18:43 PM] Joel💲: Ha bhai
+[15/07/24, 11:18:50 PM] Plain Akshay Gitam 🏫: Wo hi karra
+[15/07/24, 11:19:06 PM] Plain Akshay Gitam 🏫: Bhejta hoon jaldi
+[15/07/24, 11:19:26 PM] Joel💲: Okkk
+‎[15/07/24, 11:52:28 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[15/07/24, 11:52:28 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[15/07/24, 11:52:28 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[15/07/24, 11:52:43 PM] Plain Akshay Gitam 🏫: Done bro ✅👍🏻
+‎[16/07/24, 9:01:17 AM] Joel💲: New Doc 07-14-2024 16.23.pdf • ‎15 pages ‎document omitted
+‎[16/07/24, 5:05:36 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[16/07/24, 5:21:06 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[16/07/24, 5:21:07 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[16/07/24, 5:35:11 PM] Joel💲: david_m-_burton_elementary_number_theory_seventbook4you.pdf • ‎453 pages ‎document omitted
+‎[16/07/24, 5:35:16 PM] Plain Akshay Gitam 🏫: 01-1 Mathematical Induction.pdf • ‎16 pages ‎document omitted
+‎[16/07/24, 7:02:16 PM] Joel💲: ‎image omitted
+‎[16/07/24, 7:02:16 PM] Joel💲: ‎image omitted
+‎[16/07/24, 9:39:02 PM] Joel💲: ‎image omitted
+‎[16/07/24, 9:39:02 PM] Joel💲: ‎image omitted
+‎[16/07/24, 9:39:02 PM] Joel💲: ‎image omitted
+[16/07/24, 9:49:02 PM] Joel💲: AP I'm writing from uTube which Ravi sent
+[16/07/24, 9:53:57 PM] Joel💲: Kya huva ‎<This message was edited>
+[16/07/24, 10:06:56 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[16/07/24, 10:08:20 PM] Plain Akshay Gitam 🏫: itnne hi hai kyaa???
+[16/07/24, 10:08:42 PM] Plain Akshay Gitam 🏫: Problems!!
+[16/07/24, 10:08:52 PM] Joel💲: ..
+‎[16/07/24, 10:15:28 PM] Joel💲: ‎image omitted
+‎[16/07/24, 10:15:28 PM] Joel💲: ‎image omitted
+‎[16/07/24, 10:48:35 PM] Joel💲: ‎image omitted
+‎[16/07/24, 10:48:42 PM] Joel💲: ‎image omitted
+‎[16/07/24, 10:48:55 PM] Joel💲: ‎image omitted
+‎[17/07/24, 11:07:45 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[17/07/24, 11:07:46 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[17/07/24, 11:07:46 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[17/07/24, 11:07:46 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[17/07/24, 11:08:02 AM] Plain Akshay Gitam 🏫: Linear algebra notes
+‎[22/07/24, 8:27:04 AM] Joel💲: ‎image omitted
+‎[22/07/24, 8:27:04 AM] Joel💲: ‎image omitted
+[22/07/24, 8:29:06 AM] Plain Akshay Gitam 🏫: Q.Insertion sorting
+#include <stdio.h>
+int main ()
+{
+  int i,j,n,temp;
+  printf("Enter the number of elements");
+  scanf("%d",&n);
+  int a[n];
+  printf("Enter %d elements",n);
+  for (int i = 0; i <= n; i++)
+  {
+      scanf("%d",&a[i]);
+  }
+  for (int i = 0; i <= n; i++)
+	{
+	    temp=a[i];
+	    j=i-1;
+	    while (j>=0 && a[j]>temp)
+	    {
+	        a[j+1]=a[j];
+	        j--;
+	    }
+	    a[j+1] =temp;
+	}
+printf("sorted array\n");
+    for(i=0;i<=n;i++)
+    {
+        printf("%d",a[i]);
+    }
+  return 0;
+}
+
+
+
+Q.Selection sorting
+
+#include <stdio.h>
+int main ()
+{
+  int i,j,n,temp,min;
+  printf("Enter the number of elements");
+  scanf("%d",&n);
+  int a[n];
+  printf("Enter %d elements",n);
+  for (int i = 0; i < n; i++)
+  {
+      scanf("%d",&a[i]);
+  }
+  for (int i = 0; i < n-1; i++)
+	{ int min =i;
+	    for (j=i+1;j<n;j++)
+	    {
+	        if (a[j]<a[min])
+	        {
+	            min=j;
+	        }
+            if (min!=i)
+	        {
+	            
+	            temp =a[i];
+	            a[i]=a[min];
+	            a[min]=temp;
+	        }
+	    }
+	}
+    printf("sorted array\n");
+    for(i=0;i<n;i++)
+    {
+        printf("%d",a[i]);
+    }
+  return 0;
+}
+‎[22/07/24, 10:32:39 AM] Plain Akshay Gitam 🏫: GITAM Student list_July 24.pdf ‎document omitted
+‎[25/07/24, 9:23:51 AM] Joel💲: ‎image omitted
+‎[25/07/24, 1:19:56 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[26/07/24, 2:03:00 PM] Plain Akshay Gitam 🏫: https://docs.google.com/forms/d/e/1FAIpQLSei-AylhRo6sxowm0mpHvpkh_otBFTs4i0f_TFu4pU-iPopiA/viewform?pli=1
+[26/07/24, 4:56:47 PM] Joel💲: Q.Insertion sorting
+#include <stdio.h>
+int main ()
+{
+  int i,j,n,temp;
+  printf("Enter the number of elements");
+  scanf("%d",&n);
+  int a[n];
+  printf("Enter %d elements",n);
+  for (int i = 0; i <= n; i++)
+  {
+      scanf("%d",&a[i]);
+  }
+  for (int i = 0; i <= n; i++)
+	{
+	    temp=a[i];
+	    j=i-1;
+	    while (j>=0 && a[j]>temp)
+	    {
+	        a[j+1]=a[j];
+	        j--;
+	    }
+	    a[j+1] =temp;
+	}
+printf("sorted array\n");
+    for(i=0;i<=n;i++)
+    {
+        printf("%d",a[i]);
+    }
+  return 0;
+}
+
+
+
+Q.Selection sorting
+
+#include <stdio.h>
+int main ()
+{
+  int i,j,n,temp,min;
+  printf("Enter the number of elements");
+  scanf("%d",&n);
+  int a[n];
+  printf("Enter %d elements",n);
+  for (int i = 0; i < n; i++)
+  {
+      scanf("%d",&a[i]);
+  }
+  for (int i = 0; i < n-1; i++)
+	{ int min =i;
+	    for (j=i+1;j<n;j++)
+	    {
+	        if (a[j]<a[min])
+	        {
+	            min=j;
+	        }
+            if (min!=i)
+	        {
+	            
+	            temp =a[i];
+	            a[i]=a[min];
+	            a[min]=temp;
+	        }
+	    }
+	}
+    printf("sorted array\n");
+    for(i=0;i<n;i++)
+    {
+        printf("%d",a[i]);
+    }
+  return 0;
+}
+[26/07/24, 4:56:47 PM] Joel💲: Q.Quick sorting
+#include <stdio.h> 
+#include <stdlib.h>
+void swap(int *x, int *y) {
+    int temp = *x;
+    *x = *y;
+    *y = temp;
+}
+int partition(int arr[], int low, int high) {
+    int pivot = arr[low];
+    int start = low + 1;
+    int end = high;
+
+    while (start <= end) {
+        while (start <= end && arr[start] < pivot) {
+            start++;
+        }
+        while (start <= end && arr[end] > pivot) {
+            end--;
+        }
+        if (start < end) {
+            swap(&arr[start], &arr[end]);
+        }
+    }
+    swap(&arr[low], &arr[end]);
+    return end;
+}
+void quicksort(int arr[], int low, int high) {
+    if (low < high) {
+        int pi = partition(arr, low, high);
+        quicksort(arr, low, pi - 1);
+        quicksort(arr, pi + 1, high);
+    }
+}
+int main() {
+    int n;
+    printf("Enter the number of elements: ");
+    scanf("%d", &n);
+    int a[n];
+    printf("Enter %d elements: ", n);
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &a[i]);
+    }
+    quicksort(a, 0, n - 1);
+    printf("Sorted array: ");
+    for (int i = 0; i < n; i++) {
+        printf("%d ", a[i]);
+    }
+    return 0;
+}
+‎[26/07/24, 5:39:51 PM] Plain Akshay Gitam 🏫: workshop assignment 1.pdf • ‎30 pages ‎document omitted
+[26/07/24, 5:41:23 PM] Joel💲: Bhai
+‎[26/07/24, 5:55:39 PM] Joel💲: Computer Workshop Joel.pdf • ‎30 pages ‎document omitted
+‎[26/07/24, 5:55:58 PM] Plain Akshay Gitam 🏫: Computer Workshop Joel.pdf • ‎30 pages ‎document omitted
+[26/07/24, 7:10:11 PM] Joel💲: #include <stdio.h>
+int main ()
+{
+  int i,j,n,temp;
+  printf("Enter the number of elements");
+  scanf("%d",&n);
+  int a[n];
+  printf("Enter %d elements",n);
+  for (int i = 0; i <= n; i++)
+  {
+      scanf("%d",&a[i]);
+  }
+  for (int i = 0; i <= n; i++)
+	{
+	    temp=a[i];
+	    j=i-1;
+	    while (j>=0 && a[j]>temp)
+	    {
+	        a[j+1]=a[j];
+	        j--;
+	    }
+	    a[j+1] =temp;
+	}
+printf("sorted array\n");
+    for(i=0;i<=n;i++)
+    {
+        printf("%d",a[i]);
+    }
+  return 0;
+}
+[26/07/24, 7:14:26 PM] Plain Akshay Gitam 🏫: Selection sort?
+[26/07/24, 7:14:27 PM] Plain Akshay Gitam 🏫: Send kar
+‎[26/07/24, 8:06:01 PM] Plain Akshay Gitam 🏫: DS-3.pdf • ‎8 pages ‎document omitted
+[26/07/24, 8:08:44 PM] Plain Akshay Gitam 🏫: Time up bro 🥲
+[26/07/24, 8:08:44 PM] Joel💲: Bhai
+[26/07/24, 8:09:00 PM] Plain Akshay Gitam 🏫: Correct hai ?
+[26/07/24, 8:09:06 PM] Joel💲: Ha but
+[26/07/24, 8:09:18 PM] Plain Akshay Gitam 🏫: Tu upload kiya kya ?
+[26/07/24, 8:09:20 PM] Joel💲: Program ke necchay output dal
+[26/07/24, 8:09:21 PM] Plain Akshay Gitam 🏫: Pdf
+[26/07/24, 8:09:34 PM] Joel💲: Ss
+[26/07/24, 8:10:10 PM] Plain Akshay Gitam 🏫: Let be bro
+[26/07/24, 8:10:21 PM] Plain Akshay Gitam 🏫: ??
+[26/07/24, 8:12:14 PM] Joel💲: Nahiii
+[26/07/24, 8:12:39 PM] Plain Akshay Gitam 🏫: Maam ko msg kar
+[26/07/24, 8:12:57 PM] Joel💲: Varma karra
+[26/07/24, 8:13:04 PM] Plain Akshay Gitam 🏫: Haa okay
+[26/07/24, 10:15:27 PM] Plain Akshay Gitam 🏫: sjain@gitam.edu
+[30/07/24, 2:19:03 PM] Joel💲: Be
+[30/07/24, 2:19:05 PM] Joel💲: Nahi ara
+[30/07/24, 2:20:30 PM] Plain Akshay Gitam 🏫: Tu aa idar
+‎[30/07/24, 5:03:28 PM] Plain Akshay Gitam 🏫: DocScanner 30-Jul-2024 4-55 pm.pdf • ‎20 pages ‎document omitted
+‎[31/07/24, 2:37:32 PM] Plain Akshay Gitam 🏫: workshop assignment 2.pdf • ‎15 pages ‎document omitted
+‎[31/07/24, 4:48:31 PM] Joel💲: ‎image omitted
+‎[31/07/24, 4:48:31 PM] Joel💲: ‎image omitted
+‎[31/07/24, 4:48:31 PM] Joel💲: ‎image omitted
+‎[31/07/24, 4:48:31 PM] Joel💲: ‎image omitted
+‎[31/07/24, 4:48:31 PM] Joel💲: ‎image omitted
+‎[31/07/24, 4:48:31 PM] Joel💲: ‎image omitted
+‎[31/07/24, 4:49:53 PM] Plain Akshay Gitam 🏫: DocScanner Jul 31, 2024 4-46 PM.pdf • ‎22 pages ‎document omitted
+[31/07/24, 4:52:32 PM] Joel💲: ‎You deleted this message.
+‎[31/07/24, 4:56:38 PM] Joel💲: Akshay Data structure Assignment.pdf • ‎28 pages ‎document omitted
+[31/07/24, 6:54:47 PM] Plain Akshay Gitam 🏫: Bro?
+[31/07/24, 6:54:55 PM] Plain Akshay Gitam 🏫: Pic?
+‎[31/07/24, 6:55:19 PM] Joel💲: ‎image omitted
+‎[31/07/24, 6:55:19 PM] Joel💲: ‎image omitted
+[31/07/24, 8:00:00 PM] Joel💲: Be vo pdf handwriting change kareke bej
+[31/07/24, 8:07:05 PM] Plain Akshay Gitam 🏫: Bhejta ruk
+‎[01/08/24, 8:18:23 AM] Joel💲: ‎image omitted
+‎[01/08/24, 8:18:23 AM] Joel💲: ‎image omitted
+‎[01/08/24, 8:30:53 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[01/08/24, 8:30:54 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[01/08/24, 6:04:23 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[01/08/24, 6:04:35 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[01/08/24, 6:04:48 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[01/08/24, 8:16:41 PM] Joel💲: Bhai
+‎[02/08/24, 2:14:04 PM] Joel💲: Joel Workshop Assignment 2.pdf • ‎15 pages ‎document omitted
+[06/08/24, 9:16:03 AM] Joel💲: Score?
+[06/08/24, 9:16:24 AM] Plain Akshay Gitam 🏫: Yours?
+[06/08/24, 9:16:31 AM] Joel💲: 4
+[06/08/24, 9:16:44 AM] Plain Akshay Gitam 🏫: Same
+‎[06/08/24, 9:55:27 AM] Joel💲: ‎image omitted
+‎[08/08/24, 9:08:04 AM] Joel💲: ‎image omitted
+[09/08/24, 11:09:56 AM] Joel💲: ### Introduction to the Functionalist Approach to Religion
+
+The functionalist approach to studying religion is a perspective in sociology that seeks to understand the role and purpose of religion within society. This approach is primarily concerned with how religion contributes to social stability, cohesion, and order, rather than focusing on the content or truth of religious beliefs. Functionalist theorists, such as Emile Durkheim, Talcott Parsons, and Robert K. Merton, argue that religion is a crucial institution that plays a significant role in maintaining the social fabric of society.
+
+### Key Arguments of the Functionalist Approach
+
+#### 1. Religion as a Source of Social Cohesion
+
+One of the central arguments of the functionalist approach is that religion acts as a source of social cohesion. Emile Durkheim, a pioneering figure in sociology, is perhaps best known for his work in this area. Durkheim argued that religion brings people together by creating a sense of belonging and collective consciousness. This collective consciousness is the shared set of beliefs, values, and norms that hold a society together. According to Durkheim, religious rituals and ceremonies are vital in reinforcing this collective consciousness. For example, when members of a religious group come together for a worship service, they are not just expressing their faith; they are also reaffirming their commitment to the community and its values.
+
+Durkheim's classic study, "The Elementary Forms of Religious Life," examined how religious practices among indigenous Australian tribes fostered social cohesion. He observed that the totems and rituals central to these tribes' religious practices symbolized the society itself. When individuals worshiped their totem, they were essentially worshipping the society, thereby strengthening their ties to the community and each other.
+
+#### 2. Religion as a Mechanism for Social Control
+
+Another significant argument of the functionalist approach is that religion functions as a mechanism for social control. Religion establishes moral guidelines and ethical standards that govern individual behavior, which helps maintain social order. Talcott Parsons, another prominent functionalist, emphasized that religion provides the guidelines for appropriate behavior, which are essential for the functioning of society. These guidelines help individuals distinguish between right and wrong, thereby promoting conformity and reducing deviant behavior.
+
+Religious teachings often contain rules and commandments that align with the broader legal and moral frameworks of society. For example, many religions promote honesty, respect for others, and the importance of family, which are also valued in most societies. By encouraging individuals to adhere to these moral standards, religion helps ensure that society remains orderly and stable. When people internalize these religious values, they are more likely to behave in ways that contribute to the well-being of the community.
+
+#### 3. Religion as a Source of Meaning and Purpose
+
+The functionalist approach also argues that religion provides individuals with a sense of meaning and purpose in life. This is particularly important in times of crisis or uncertainty, when people may struggle to understand the world around them. Religion offers explanations for life's mysteries, such as the meaning of life, the nature of good and evil, and what happens after death. By providing answers to these fundamental questions, religion helps individuals cope with the anxieties and uncertainties of life.
+
+For example, in the face of suffering or the death of a loved one, religious beliefs can offer comfort by providing a framework for understanding these experiences. The belief in an afterlife, for instance, can help individuals find solace in the idea that death is not the end but a transition to another form of existence. This sense of meaning and purpose can give people the strength to endure difficult circumstances and continue to contribute to society.
+
+#### 4. Religion as a Source of Social Integration
+
+Functionalist theorists also argue that religion plays a crucial role in promoting social integration. Social integration refers to the process by which individuals are incorporated into the social structure of society, developing a sense of belonging and identity within that structure. Religion can be a powerful force for social integration by providing individuals with a sense of community and shared identity.
+
+Religious communities often serve as support networks for individuals, offering not only spiritual guidance but also social and emotional support. For instance, religious groups may provide assistance to those in need, such as food, shelter, or financial help, fostering a sense of solidarity among members. By bringing people together, religion helps to create strong social bonds that contribute to the overall cohesion and stability of society.
+
+#### 5. Religion as a Vehicle for Social Change
+
+While functionalists primarily view religion as a conservative force that maintains social order, they also recognize that religion can be a vehicle for social change. This occurs when religious beliefs and practices inspire individuals or groups to challenge the status quo and advocate for changes in society. For example, the Civil Rights Movement in the United States was heavily influenced by religious leaders like Martin Luther King Jr., who used religious rhetoric to argue for racial equality and justice.
+
+In this sense, religion can serve as both a stabilizing force and a catalyst for change. It can reinforce existing social structures, but it can also inspire movements that seek to transform those structures in pursuit of greater justice and equality. This dual role of religion highlights its complex and multifaceted nature within society.
+
+### Criticisms of the Functionalist Approach
+
+While the functionalist approach offers valuable insights into the role of religion in society, it is not without its criticisms. One of the main criticisms is that functionalism tends to overlook the ways in which religion can be divisive or oppressive. For example, religious differences have often been a source of conflict and violence, such as in the case of religious wars or persecution of minority religious groups. Critics argue that the functionalist perspective fails to adequately address these negative aspects of religion.
+
+Additionally, some critics argue that functionalism overemphasizes the role of religion in maintaining social order and cohesion, while underestimating the importance of other factors, such as economic and political structures. For instance, Marxist theorists argue that religion is not a neutral force for social cohesion, but rather a tool used by the ruling class to maintain their power and control over the working class.
+
+### Conclusion
+
+In conclusion, the functionalist approach to studying religion provides a framework for understanding how religion contributes to the stability and cohesion of society. By examining the ways in which religion fosters social cohesion, serves as a mechanism for social control, provides meaning and purpose, promotes social integration, and acts as a vehicle for social change, functionalist theorists offer valuable insights into the role of religion in human societies. However, it is important to recognize the limitations of this approach, particularly in its tendency to overlook the potential for religion to be a source of conflict and division. Despite these criticisms, the functionalist perspective remains an important tool for understanding the complex and multifaceted role of religion in society.
+‎[09/08/24, 12:03:07 PM] Plain Akshay Gitam 🏫: Document (1).pdf • ‎4 pages ‎document omitted
+[09/08/24, 12:04:43 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[09/08/24, 12:05:21 PM] Plain Akshay Gitam 🏫: dbarman@gitam.edu
+‎[09/08/24, 3:50:34 PM] Plain Akshay Gitam 🏫: ‎video omitted
+[12/08/24, 8:44:15 AM] Plain Akshay Gitam 🏫: #include <stdio.h>
+#include <stdlib.h>
+
+/
+struct node {
+    int data;
+    struct node *next;
+};
+
+
+struct node* addToEmpty(int data) {
+    struct node *temp = (struct node *)malloc(sizeof(struct node));
+    temp->data = data;
+    temp->next = temp;  
+    return temp;
+}
+
+
+struct node* addAtBeg(struct node *tail, int data) {
+    if (tail == NULL) {
+        
+        return addToEmpty(data);
+    } else {
+        struct node *newP = (struct node *)malloc(sizeof(struct node));
+        newP->data = data;
+        newP->next = tail->next;  
+        tail->next = newP;        
+        return tail;              
+    }
+}
+
+
+void printList(struct node *tail) {
+    if (tail == NULL) return;
+
+    struct node *temp = tail->next;  
+    do {
+        printf("%d -> ", temp->data);
+        temp = temp->next;
+    } while (temp != tail->next);  
+    printf("(circular)\n");
+}
+
+int main() {
+    struct node *tail = NULL;
+
+    tail = addAtBeg(tail, 10);
+    tail = addAtBeg(tail, 20);
+    tail = addAtBeg(tail, 30);
+    
+ 
+    printList(tail);
+
+    return 0;
+}
+[12/08/24, 8:44:43 AM] Plain Akshay Gitam 🏫: #include <stdio.h>
+#include <stdlib.h>
+
+// Definition of the node structure
+struct node {
+    int data;
+    struct node *next;
+};
+
+// Function to create a new node
+struct node* createNode(int data) {
+    struct node *newNode = (struct node*)malloc(sizeof(struct node));
+    if (newNode == NULL) {
+        printf("Memory allocation failed\n");
+        exit(1);
+    }
+    newNode->data = data;
+    newNode->next = newNode;  // In a circular linked list, a node points to itself
+    return newNode;
+}
+
+// Function to append a node to the circular linked list
+void append(struct node **tail, int data) {
+    struct node *newNode = createNode(data);
+    if (*tail == NULL) {
+        // The list is empty, so initialize the list with the new node
+        *tail = newNode;
+    } else {
+        // Insert the new node after the current tail and update the tail
+        newNode->next = (*tail)->next;
+        (*tail)->next = newNode;
+        *tail = newNode;
+    }
+}
+
+// Function to print the circular linked list
+void printList(struct node *tail) {
+    if (tail == NULL) {
+        printf("List is empty\n");
+        return;
+    }
+
+    struct node *p = tail->next; // Start from the head of the list
+    do {
+        printf("%d ", p->data);
+        p = p->next;
+    } while (p != tail->next);
+    printf("\n");
+}
+
+int main() {
+    struct node *tail = NULL; // Initialize tail to NULL for an empty list
+
+    // Append nodes to the list
+    append(&tail, 1);
+    append(&tail, 2);
+    append(&tail, 3);
+    append(&tail, 4);
+
+    // Print the circular linked list
+    printList(tail);
+
+    // Free memory (important in a real program, though not shown here for simplicity)
+    // In a real application, you should add code to free all nodes in the list
+
+    return 0;
+}
+[12/08/24, 9:06:27 AM] Joel💲: 🪽
+[12/08/24, 3:25:17 PM] Joel💲: The OSI model can be illustrated using the analogy of a pizza delivery, particularly in the context of an email transfer. Here's how each layer would map to the process of sending an email, using the pizza delivery as a metaphor:
+
+### 1. **Physical Layer (Layer 1):** 
+   - **Pizza Delivery:** The road or path used to deliver the pizza.
+   - **Email Transfer:** The physical medium (like cables, Wi-Fi) over which the email data travels.
+
+### 2. **Data Link Layer (Layer 2):** 
+   - **Pizza Delivery:** The pizza box that protects the pizza during delivery.
+   - **Email Transfer:** Frames that contain error-checking information and data formatting to ensure reliable transmission.
+
+### 3. **Network Layer (Layer 3):** 
+   - **Pizza Delivery:** The delivery route chosen to get the pizza to the correct address.
+   - **Email Transfer:** The IP address routing that directs the email from the sender to the recipient’s server.
+
+### 4. **Transport Layer (Layer 4):** 
+   - **Pizza Delivery:** Ensuring the pizza is delivered without damage, maybe by offering guarantees or compensation for delays.
+   - **Email Transfer:** TCP/UDP protocols that ensure the email is delivered reliably, managing data integrity and retransmission if needed.
+
+### 5. **Session Layer (Layer 5):** 
+   - **Pizza Delivery:** Keeping the communication between the customer and the pizza shop open for any modifications or updates to the order.
+   - **Email Transfer:** Manages the session between the email client and server, ensuring that the email exchange is properly coordinated and controlled.
+
+### 6. **Presentation Layer (Layer 6):** 
+   - **Pizza Delivery:** The presentation of the pizza (how it’s cut, garnished, etc.) when it arrives at your door.
+   - **Email Transfer:** Formatting the email so it’s readable, encoding/decoding it as necessary (e.g., converting from HTML to plain text).
+
+### 7. **Application Layer (Layer 7):** 
+   - **Pizza Delivery:** The pizza itself that the customer finally eats.
+   - **Email Transfer:** The actual email content (text, attachments) that the user sends and receives through applications like Gmail or Outlook.
+
+This analogy helps break down the complex OSI model into more understandable, real-world terms by comparing it to a familiar process like pizza delivery.
+[20/08/24, 3:16:39 PM] Joel💲: Ticket Mila?
+[20/08/24, 3:17:11 PM] Plain Akshay Gitam 🏫: Ha bhai mil toh gaya hai
+[20/08/24, 3:17:27 PM] Plain Akshay Gitam 🏫: Kal ka mila mila hai
+[20/08/24, 3:17:35 PM] Plain Akshay Gitam 🏫: Bhohut stress hora mujhe
+[20/08/24, 3:17:57 PM] Plain Akshay Gitam 🏫: Koi mid exams rakhe toh kya karna bolke
+‎[20/08/24, 3:18:03 PM] Joel💲: ‎GIF omitted
+[20/08/24, 3:18:07 PM] Joel💲: Chill kar
+[20/08/24, 3:18:30 PM] Plain Akshay Gitam 🏫: 🥲👍🏻 l
+[20/08/24, 3:18:36 PM] Joel💲: Hmm
+[20/08/24, 3:18:39 PM] Plain Akshay Gitam 🏫: Maza lera
+[20/08/24, 3:18:46 PM] Joel💲: 😂
+[20/08/24, 3:18:51 PM] Joel💲: Tension nokko le
+[20/08/24, 3:18:57 PM] Joel💲: Kya be nahi lere
+[20/08/24, 3:19:11 PM] Plain Akshay Gitam 🏫: Sachii
+[20/08/24, 3:19:18 PM] Joel💲: Ha
+[20/08/24, 3:19:31 PM] Plain Akshay Gitam 🏫: Okay
+[20/08/24, 3:19:36 PM] Joel💲: Muchi
+[20/08/24, 3:19:41 PM] Plain Akshay Gitam 🏫: Call kiya tha na ?
+[20/08/24, 3:19:53 PM] Joel💲: Puchhne
+[20/08/24, 3:20:00 PM] Joel💲: Aur sir quiz leye
+[20/08/24, 3:20:01 PM] Plain Akshay Gitam 🏫: Hmm
+[20/08/24, 3:20:07 PM] Plain Akshay Gitam 🏫: Konsa?
+[20/08/24, 3:20:19 PM] Joel💲: Human
+[20/08/24, 3:20:23 PM] Joel💲: Values
+[20/08/24, 3:54:56 PM] Plain Akshay Gitam 🏫: 😕🥲
+[20/08/24, 4:03:45 PM] Joel💲: Nahi be
+[20/08/24, 4:03:51 PM] Joel💲: Chup bola
+[20/08/24, 4:04:56 PM] Plain Akshay Gitam 🏫: Bhai maza mat le ba 🙏🏻🥲
+[20/08/24, 4:05:14 PM] Plain Akshay Gitam 🏫: Idar fatke haath me aaya
+[20/08/24, 4:05:16 PM] Joel💲: Okk
+[20/08/24, 4:05:27 PM] Joel💲: Ooookk bhai
+[20/08/24, 4:06:03 PM] Plain Akshay Gitam 🏫: 🙃❣️
+[21/08/24, 11:57:26 AM] Plain Akshay Gitam 🏫: Dear Sir/Madam,
+Good Morning!!
+
+This is to inform you that the MID Exams are as per academic calendar scheduled (sept. 2nd to 6th) have been postponed. The new dates for MID Exams are from September 16th to 20th, 2024. 
+
+Please inform the students about this change.
+‎[22/08/24, 6:26:44 PM] Joel💲: ‎Contact card omitted
+[26/08/24, 9:08:37 PM] Plain Akshay Gitam 🏫: ### 1. **Components/Key Elements of Data**
+Data refers to any information that is processed or stored by a computer. The key elements of data include:
+
+- **Bits and Bytes**: The smallest unit of data is a bit (0 or 1). Eight bits form a byte, which can represent a character.
+- **Files**: Groups of data stored together on a computer.
+- **Packets**: Data is divided into packets for transmission over a network.
+- **Protocols**: Rules that govern how data is transmitted and received.
+
+### 2. **Data Communication Model**
+The data communication model explains how data is transferred between two or more devices. It involves:
+
+- **Sender**: The device that sends the data.
+- **Receiver**: The device that receives the data.
+- **Medium**: The channel through which the data travels (e.g., cables, wireless signals).
+- **Message**: The actual data being sent.
+- **Protocol**: The set of rules that ensures successful communication between devices.
+
+### 3. **Topology and Its Types**
+Network topology refers to the arrangement of different elements (nodes) in a computer network. The main types are:
+
+- **Bus Topology**: All devices share a single communication line.
+- **Star Topology**: All devices are connected to a central hub.
+- **Ring Topology**: Devices are connected in a circular manner.
+- **Mesh Topology**: Every device is connected to every other device.
+- **Tree Topology**: A combination of star and bus topologies.
+
+### 4. **Network Types**
+Networks are categorized based on their size and geographic reach:
+
+- **LAN (Local Area Network)**: A network that covers a small area like a single building.
+- **WAN (Wide Area Network)**: A network that covers a large area, such as a city or even worldwide.
+- **MAN (Metropolitan Area Network)**: A network that covers a larger area than LAN but smaller than WAN, like a city.
+- **PAN (Personal Area Network)**: A very small network for personal devices, like connecting a smartphone to a computer.
+
+### 5. **Internet Architecture**
+The internet architecture refers to the structure of the global system of interconnected networks. It involves:
+
+- **End Systems**: Devices like computers, smartphones, etc.
+- **Network Core**: Routers and switches that forward data.
+- **Protocols**: Rules that ensure data is transferred correctly, like HTTP, FTP, etc.
+- **ISPs (Internet Service Providers)**: Companies that provide access to the internet.
+
+### 6. **TCP/IP Model**
+The TCP/IP model is a set of protocols that define how data should be transmitted over the internet. It has four layers:
+
+1. **Application Layer**: Deals with application services (e.g., HTTP for web browsing).
+2. **Transport Layer**: Ensures data is delivered error-free (e.g., TCP, UDP).
+3. **Internet Layer**: Routes data from source to destination (e.g., IP protocol).
+4. **Network Access Layer**: Handles the physical transmission of data.
+
+### 7. **OSI Model**
+The OSI (Open Systems Interconnection) model is a conceptual framework used to understand network interactions in seven layers:
+
+1. **Physical Layer**: Deals with the physical connection.
+2. **Data Link Layer**: Handles error detection and correction.
+3. **Network Layer**: Responsible for routing.
+4. **Transport Layer**: Ensures reliable data transfer.
+5. **Session Layer**: Manages sessions between applications.
+6. **Presentation Layer**: Translates data into a readable format.
+7. **Application Layer**: Interfaces with software applications.
+
+### 8. **Comparison Between OSI and TCP/IP Models**
+- **Number of Layers**: OSI has 7 layers, TCP/IP has 4 layers.
+- **Use**: OSI is a theoretical model, while TCP/IP is used in real networks.
+- **Layer Functions**: OSI model layers are more specific, while TCP/IP layers combine similar functions (e.g., the OSI application, presentation, and session layers are combined into one in TCP/IP).
+-
+[26/08/24, 9:09:31 PM] Plain Akshay Gitam 🏫: Bhai  thoda ye padhinge aur thoda g-learn mein se dekh ke padhinge
+[26/08/24, 10:48:03 PM] Plain Akshay Gitam 🏫: Module -1
+1. Components/key elements of data
+2. Data communication model
+3. Topology nd it's types 
+4. Network types
+5. Internet architecture 
+6. Tcp/ip model
+7. Osi model
+8. Comparison between osi nd tcp/ip
+‎[27/08/24, 1:05:54 PM] Joel💲: DS assignment 2 (Shreyas 2023007172).pdf • ‎14 pages ‎document omitted
+‎[27/08/24, 2:59:34 PM] Joel💲: Joel Data Structure Assignment 2.pdf • ‎13 pages ‎document omitted
+‎[27/08/24, 3:00:58 PM] Plain Akshay Gitam 🏫: Joel Data Structure Assignment 2.pdf • ‎13 pages ‎document omitted
+‎[27/08/24, 3:07:59 PM] Joel💲: Akshay Data Structure Assignment 2.pdf • ‎14 pages ‎document omitted
+‎[27/08/24, 3:11:37 PM] Plain Akshay Gitam 🏫: Akshay Data Structure Assignment 2.pdf • ‎14 pages ‎document omitted
+[28/08/24, 12:58:46 PM] Joel💲: Sumeet ka laptop de
+[28/08/24, 12:58:55 PM] Joel💲: Pg ke pass akar
+[28/08/24, 12:59:06 PM] Joel💲: Badme
+[28/08/24, 12:59:21 PM] Plain Akshay Gitam 🏫: Tujhe chahiye?
+[28/08/24, 12:59:28 PM] Joel💲: Ha
+[28/08/24, 12:59:40 PM] Plain Akshay Gitam 🏫: Kyu?👀
+[28/08/24, 12:59:48 PM] Plain Akshay Gitam 🏫: Coding!!
+[28/08/24, 1:00:01 PM] Joel💲: Sneha ko
+[28/08/24, 1:00:20 PM] Plain Akshay Gitam 🏫: Hm
+[28/08/24, 1:00:50 PM] Plain Akshay Gitam 🏫: Class hone ke baad call kar
+[28/08/24, 1:01:01 PM] Joel💲: Ok
+[28/08/24, 1:19:08 PM] Joel💲: Bhai
+[28/08/24, 1:19:27 PM] Plain Akshay Gitam 🏫: Ha ?
+[28/08/24, 1:19:45 PM] Joel💲: Class huva
+[28/08/24, 1:20:11 PM] Joel💲: Mera
+[28/08/24, 1:20:17 PM] Joel💲: Mai pg jaro
+[28/08/24, 1:20:20 PM] Plain Akshay Gitam 🏫: Start hone se pehle hi khatam 🥲
+[28/08/24, 1:20:24 PM] Joel💲: 😁😁
+[28/08/24, 1:20:34 PM] Plain Akshay Gitam 🏫: Okay 😅
+[28/08/24, 1:20:39 PM] Joel💲: Pg ke neeche akar cal kar
+[28/08/24, 1:21:34 PM] Plain Akshay Gitam 🏫: Nhi karta
+[28/08/24, 1:24:10 PM] Joel💲: Kar be
+‎[28/08/24, 9:52:10 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/08/24, 9:52:10 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[28/08/24, 9:52:11 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[29/08/24, 10:00:02 AM] Joel💲: https://maps.app.goo.gl/tQe93TEdoa2EfS296
+‎[29/08/24, 10:00:02 AM] Joel💲: ‎image omitted
+‎[29/08/24, 10:00:03 AM] Joel💲: ‎image omitted
+‎[29/08/24, 10:30:02 AM] Joel💲: machine setup.pdf • ‎6 pages ‎document omitted
+[29/08/24, 10:44:02 AM] Joel💲: ‎You deleted this message.
+[29/08/24, 10:45:23 AM] Plain Akshay Gitam 🏫: Bhejj baa
+‎[29/08/24, 10:45:31 AM] Joel💲: plain Akshay Workshop Assignment 3.pdf • ‎6 pages ‎document omitted
+‎[29/08/24, 10:50:56 AM] Joel💲: Joel Workshop Assignment 3.pdf • ‎6 pages ‎document omitted
+‎[29/08/24, 10:51:39 AM] Plain Akshay Gitam 🏫: Joel Workshop Assignment 3.pdf • ‎6 pages ‎document omitted
+[29/08/24, 3:31:23 PM] Joel💲: Bhai door nahi open karra🥲
+[29/08/24, 8:57:14 PM] Joel💲: Kidar hai?
+[29/08/24, 8:57:34 PM] Plain Akshay Gitam 🏫: Bhai train me
+[29/08/24, 8:57:44 PM] Plain Akshay Gitam 🏫: Mein call karne hi wala thaa
+[29/08/24, 8:57:58 PM] Plain Akshay Gitam 🏫: Papa se baat karra tha isliye yaad gaya
+[29/08/24, 8:58:16 PM] Joel💲: Ookkkkkkk bhai
+[29/08/24, 8:58:46 PM] Plain Akshay Gitam 🏫: Khana?
+[29/08/24, 8:59:15 PM] Joel💲: Kya bhai ‎<This message was edited>
+[29/08/24, 8:59:24 PM] Joel💲: Tera?
+[29/08/24, 8:59:30 PM] Joel💲: Parcel leya tha na
+[29/08/24, 8:59:49 PM] Plain Akshay Gitam 🏫: Tera hua kya pucha!!
+[29/08/24, 8:59:51 PM] Plain Akshay Gitam 🏫: Khana
+[29/08/24, 8:59:58 PM] Plain Akshay Gitam 🏫: Haii hai
+[29/08/24, 9:00:39 PM] Joel💲: Kaya*
+‎[29/08/24, 9:00:53 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[29/08/24, 9:01:02 PM] Plain Akshay Gitam 🏫: Khara dekh abhi
+[29/08/24, 9:01:11 PM] Plain Akshay Gitam 🏫: Tu khaya khana?
+[29/08/24, 9:01:12 PM] Joel💲: Ok bhai
+[29/08/24, 9:01:36 PM] Plain Akshay Gitam 🏫: Tera hua??
+[29/08/24, 9:03:11 PM] Joel💲: Hua bhaiiii
+[29/08/24, 9:03:17 PM] Joel💲: .
+[29/08/24, 9:03:33 PM] Plain Akshay Gitam 🏫: Kaya nhi khaya
+[29/08/24, 9:04:01 PM] Joel💲: 👍🏻
+[29/08/24, 9:04:04 PM] Joel💲: Ok bhai
+[29/08/24, 9:04:34 PM] Plain Akshay Gitam 🏫: Ok ...!!
+[29/08/24, 9:04:44 PM] Plain Akshay Gitam 🏫: ABHIii
+[29/08/24, 9:04:55 PM] Plain Akshay Gitam 🏫: 😅
+[29/08/24, 9:05:02 PM] Joel💲: 😂
+[29/08/24, 9:05:04 PM] Joel💲: Ok
+[29/08/24, 9:06:31 PM] Plain Akshay Gitam 🏫: Good night bhaii
+[29/08/24, 9:06:43 PM] Plain Akshay Gitam 🏫: Sweet dreams ✨
+[29/08/24, 9:06:53 PM] Joel💲: Good night sweet dreams
+[29/08/24, 9:07:10 PM] Plain Akshay Gitam 🏫: Kal ek din samal le
+[29/08/24, 9:07:29 PM] Joel💲: Ok bhai
+‎[30/08/24, 9:08:46 AM] Joel💲: Creating a resume involves organizing your personal.docx ‎document omitted
+[30/08/24, 9:08:56 AM] Joel💲: Tera resume details edit karke upload kar
+[30/08/24, 9:10:27 AM] Plain Akshay Gitam 🏫: Bhai idar network issue hai tu hi karke upload kar
+[30/08/24, 9:13:34 AM] Joel💲: Edit kar be isko
+[30/08/24, 9:13:37 AM] Joel💲: Details
+[30/08/24, 9:13:48 AM] Joel💲: Karke merko bej
+[30/08/24, 9:58:14 AM] Plain Akshay Gitam 🏫: Bhai sun
+[30/08/24, 9:58:28 AM] Joel💲: Ha
+[30/08/24, 9:58:49 AM] Plain Akshay Gitam 🏫: Isme jo jo hai wo fill karna kya? ‎<This message was edited>
+‎[30/08/24, 9:59:13 AM] Joel💲: Creating a resume (1).pdf • ‎3 pages ‎document omitted
+[30/08/24, 9:59:26 AM] Joel💲: Refer kar
+[30/08/24, 9:59:45 AM] Joel💲: Kar ke ready rak but upload nakko kar
+[30/08/24, 9:59:50 AM] Joel💲: Bat me karenge
+[30/08/24, 10:00:15 AM] Plain Akshay Gitam 🏫: Bhai tu hi karde na
+[30/08/24, 10:00:32 AM] Plain Akshay Gitam 🏫: Mein thoda busy hoon
+[30/08/24, 10:00:56 AM] Plain Akshay Gitam 🏫: Koi information chahiye toh msg kar mein bolta
+[30/08/24, 10:00:57 AM] Joel💲: Ok
+[30/08/24, 10:01:05 AM] Joel💲: Tera photo bej
+‎[30/08/24, 10:55:20 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[30/08/24, 10:56:29 AM] Joel💲: Bhai pagal
+[30/08/24, 10:56:35 AM] Joel💲: Hai kya be
+[30/08/24, 10:56:40 AM] Plain Akshay Gitam 🏫: Isko hii
+[30/08/24, 10:56:48 AM] Plain Akshay Gitam 🏫: Crop kar
+[30/08/24, 10:57:00 AM] Joel💲: Tere marje
+‎[30/08/24, 10:57:45 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[30/08/24, 10:57:53 AM] Plain Akshay Gitam 🏫: Ye dal
+[30/08/24, 10:58:35 AM] Joel💲: Ok
+‎[30/08/24, 4:01:10 PM] Joel💲: Creating a resume involves organizing your personal.pdf • ‎3 pages ‎document omitted
+[30/08/24, 4:01:17 PM] Joel💲: Dek le ek bar
+[30/08/24, 6:43:29 PM] Plain Akshay Gitam 🏫: Ha acha hai
+[30/08/24, 6:45:14 PM] Plain Akshay Gitam 🏫: Bhai usme email aur branch change hai chalta na?
+[30/08/24, 6:45:30 PM] Plain Akshay Gitam 🏫: Aur aaj test liye kya DC?
+[30/08/24, 6:46:25 PM] Joel💲: Khubsurat dikra na
+[30/08/24, 6:46:40 PM] Plain Akshay Gitam 🏫: 😄
+[30/08/24, 6:46:52 PM] Joel💲: Accha hai kate😒
+[30/08/24, 6:46:55 PM] Plain Akshay Gitam 🏫: Agar acha nhi lagra toh change kar ba
+[30/08/24, 6:47:04 PM] Joel💲: Content dek boleto
+[30/08/24, 6:47:21 PM] Plain Akshay Gitam 🏫: Dekha..
+[30/08/24, 6:47:24 PM] Plain Akshay Gitam 🏫: ..
+[30/08/24, 6:47:30 PM] Joel💲: Hmm chalte
+[30/08/24, 6:47:33 PM] Plain Akshay Gitam 🏫: Email aur branch change h
+[30/08/24, 6:47:45 PM] Plain Akshay Gitam 🏫: Phir chalt
+[30/08/24, 6:47:50 PM] Plain Akshay Gitam 🏫: a*
+[30/08/24, 6:48:02 PM] Plain Akshay Gitam 🏫: ..
+[30/08/24, 6:48:21 PM] Joel💲: Nahe
+[30/08/24, 6:48:28 PM] Joel💲: Group me message check kar
+[30/08/24, 6:48:39 PM] Plain Akshay Gitam 🏫: Kab lete bole
+[30/08/24, 6:48:41 PM] Plain Akshay Gitam 🏫: ?
+[30/08/24, 6:48:45 PM] Plain Akshay Gitam 🏫: Monday?
+[30/08/24, 6:48:49 PM] Joel💲: Ha
+[30/08/24, 6:49:01 PM] Plain Akshay Gitam 🏫: Module -2 ya 1?
+[30/08/24, 6:49:07 PM] Joel💲: 1
+[30/08/24, 6:49:15 PM] Joel💲: 2 Tuesday
+[30/08/24, 6:49:25 PM] Joel💲: Quiz be Monday
+[30/08/24, 6:49:28 PM] Plain Akshay Gitam 🏫: Back to back
+[30/08/24, 6:49:32 PM] Plain Akshay Gitam 🏫: 🥲
+[30/08/24, 6:49:47 PM] Joel💲: Back to back 🔥
+[30/08/24, 6:49:48 PM] Plain Akshay Gitam 🏫: Bhai lab exam bhi hai be kya karna monday? ‎<This message was edited>
+[30/08/24, 6:50:38 PM] Joel💲: Hmm
+[30/08/24, 6:50:51 PM] Plain Akshay Gitam 🏫: Kya karna?
+[30/08/24, 6:50:56 PM] Plain Akshay Gitam 🏫: Padhraa?
+[30/08/24, 6:51:01 PM] Joel💲: College
+[30/08/24, 6:51:14 PM] Plain Akshay Gitam 🏫: Clg me h?
+[30/08/24, 6:51:41 PM] Plain Akshay Gitam 🏫: Bhai lab exam ko padhta kya?
+[30/08/24, 8:07:36 PM] Joel💲: Ha
+[30/08/24, 8:12:28 PM] Plain Akshay Gitam 🏫: Kya padhta wo bhej
+[30/08/24, 8:12:40 PM] Joel💲: Aaaa
+[30/08/24, 8:12:59 PM] Joel💲: Vo observation Mai hai na vohi
+[30/08/24, 8:13:17 PM] Plain Akshay Gitam 🏫: Chor bhai idar padhne nhi hota
+[30/08/24, 8:18:15 PM] Joel💲: Ok
+[01/09/24, 10:57:43 PM] Plain Akshay Gitam 🏫: Bhaii
+[01/09/24, 10:58:09 PM] Plain Akshay Gitam 🏫: Train bhohut late hua.. almost 2hrs45mins
+[01/09/24, 10:59:56 PM] Plain Akshay Gitam 🏫: Toh abhi ksr bhi nhi pucha aur train bhi nhi hai dodballapur aane abhi toh mein mere bhai ke pass hi stay karta aaj night kal morning aata
+[01/09/24, 11:08:10 PM] Joel💲: Okok Bhai
+[01/09/24, 11:08:23 PM] Joel💲: Morning 5 clock ko bus pakad ke aa
+[01/09/24, 11:09:30 PM] Plain Akshay Gitam 🏫: 🥲
+[01/09/24, 11:09:40 PM] Joel💲: Haa
+[01/09/24, 11:09:51 PM] Plain Akshay Gitam 🏫: Bhaii mere 3 days se neend nhi h
+[01/09/24, 11:10:05 PM] Plain Akshay Gitam 🏫: Mein bhi insan hi hoon
+[01/09/24, 11:10:47 PM] Plain Akshay Gitam 🏫: Kya karna samjhra nhii
+[01/09/24, 11:12:55 PM] Joel💲: Ha bhai
+[02/09/24, 10:06:39 AM] Plain Akshay Gitam 🏫: Bhaiii
+[02/09/24, 10:06:49 AM] Plain Akshay Gitam 🏫: Abhi dodballapur station aaya dekhh
+[02/09/24, 10:06:57 AM] Plain Akshay Gitam 🏫: Abhi auto me baitha..
+[02/09/24, 10:45:00 AM] Joel💲: Quiz hai bolre edar sir
+[02/09/24, 10:45:24 AM] Plain Akshay Gitam 🏫: Haa kyaa 🥲
+[02/09/24, 10:45:32 AM] Joel💲: Haa
+[02/09/24, 10:45:40 AM] Plain Akshay Gitam 🏫: Bhai kya karuu be aabb
+[02/09/24, 10:45:45 AM] Plain Akshay Gitam 🏫: Pg mein hoon
+[02/09/24, 10:45:49 AM] Plain Akshay Gitam 🏫: Dekhh
+[02/09/24, 10:45:56 AM] Joel💲: Huch be nahi karsakta
+[02/09/24, 10:46:05 AM] Plain Akshay Gitam 🏫: 🥲
+[02/09/24, 10:46:26 AM] Plain Akshay Gitam 🏫: Exam kaisa likha?
+[02/09/24, 10:46:44 AM] Joel💲: Okok
+[02/09/24, 10:46:57 AM] Plain Akshay Gitam 🏫: Hm
+[02/09/24, 10:47:08 AM] Plain Akshay Gitam 🏫: Bhai mera toh present aaya be attandance
+[02/09/24, 10:47:17 AM] Plain Akshay Gitam 🏫: Tu bola kya maam ko?
+[02/09/24, 10:47:17 AM] Joel💲: 😒
+[02/09/24, 10:47:23 AM] Joel💲: Abhi attendance lera
+[02/09/24, 10:47:26 AM] Joel💲: Start keye
+[02/09/24, 10:47:31 AM] Plain Akshay Gitam 🏫: Wo nhi
+[02/09/24, 10:47:34 AM] Plain Akshay Gitam 🏫: DS
+[02/09/24, 10:47:39 AM] Joel💲: Nahi
+[02/09/24, 10:47:47 AM] Joel💲: Tu mam ko inform Kara kya?
+[02/09/24, 10:47:53 AM] Plain Akshay Gitam 🏫: Nhi kiya
+[02/09/24, 10:48:04 AM] Joel💲: Esleya
+[02/09/24, 10:48:15 AM] Plain Akshay Gitam 🏫: Present kaise aaya pata nhi 😕
+[02/09/24, 10:48:15 AM] Joel💲: Mai be socha
+[02/09/24, 10:48:24 AM] Joel💲: Mam Tera name nahi leye
+[02/09/24, 10:48:26 AM] Joel💲: Bee
+[02/09/24, 10:48:46 AM] Joel💲: Direct varma ka name leye
+[02/09/24, 10:48:55 AM] Joel💲: Laga mereko
+[02/09/24, 10:49:16 AM] Plain Akshay Gitam 🏫: Bhai ab kya karna?
+[02/09/24, 10:49:28 AM] Plain Akshay Gitam 🏫: Ma'am ko baat karinge after the clg hrs?
+[02/09/24, 10:49:53 AM] Joel💲: Ok
+[02/09/24, 10:50:19 AM] Plain Akshay Gitam 🏫: Hm
+[04/09/24, 11:12:55 AM] Joel💲: 1. Finding Prime Implicants
+
+– Simplify the following Boolean function using a K-Map and identify all prime implicants:
+
+f(A, B, C, D) = ∑(0, 1, 2, 5, 8, 9, 10, 14)
+
+2. Minimization with Don’t Care Conditions
+
+– Given the Boolean function with don’t care conditions, use a K-Map to minimize it:
+
+f(A, B, C) = ∑(0, 1, 2, 5, 7) + d(3, 6)
+
+3. Finding Essential Prime Implicants
+
+– For the following function, find the essential prime implicants using a K-Map:
+
+f(A, B, C, D) = ∑(1, 3, 7, 11, 15) + d(0, 2, 5)
+
+4. Four-Variable K-Map Minimization
+
+– Simplify the given Boolean function using a 4-variable K-Map:
+
+f(A, B, C, D) = ∑(1, 3, 7, 11, 15, 19, 23, 27, 31)
+
+5. Implicants and Essential Prime Implicants
+
+– Determine all implicants and essential prime implicants for the function:
+
+f(A, B, C) = ∑(0, 1, 2, 3, 5, 7)
+
+6. Three-Variable K-Map Simplification
+
+– Use a 3-variable K-Map to simplify the Boolean function:
+
+f(A, B, C) = ∑(1, 3, 4, 6, 7)
+[04/09/24, 11:14:17 AM] Joel💲: #include<stdio.h>
+int main()
+{
+int flag=-1,i,n,ele;
+printf("enter the size of array");
+scanf("%d",&n);
+int a[n];
+printf("enter the elements");
+for(i=0;i<n;i++)
+{
+scanf("%d",&a[i]);
+}
+printf("enter the element to be searched");
+scanf("%d",&ele);
+for(i=0;i<n;i++)
+{
+if(ele==a[i])
+{
+flag=i;
+break;}
+}
+if(flag>-1)
+{
+printf("element to be founded at %d",flag+1);
+}
+else
+{
+printf("element does not found");
+}
+}
+[04/09/24, 11:50:15 AM] Joel💲: 1. Finding Prime Implicants
+
+– Simplify the following Boolean function using a K-Map and identify all prime implicants:
+
+f(A, B, C, D) = ∑(0, 1, 2, 5, 8, 9, 10, 14)
+
+2. Minimization with Don’t Care Conditions
+
+– Given the Boolean function with don’t care conditions, use a K-Map to minimize it:
+
+f(A, B, C) = ∑(0, 1, 2, 5, 7) + d(3, 6)
+
+3. Finding Essential Prime Implicants
+
+– For the following function, find the essential prime implicants using a K-Map:
+
+f(A, B, C, D) = ∑(1, 3, 7, 11, 15) + d(0, 2, 5)
+
+4. Four-Variable K-Map Minimization
+
+– Simplify the given Boolean function using a 4-variable K-Map:
+
+f(A, B, C, D) = ∑(1, 3, 7, 11, 15, 19, 23, 27, 31)
+
+5. Implicants and Essential Prime Implicants
+
+– Determine all implicants and essential prime implicants for the function:
+
+f(A, B, C) = ∑(0, 1, 2, 3, 5, 7)
+
+6. Three-Variable K-Map Simplification
+
+– Use a 3-variable K-Map to simplify the Boolean function:
+
+f(A, B, C) = ∑(1, 3, 4, 6, 7)
+[04/09/24, 5:26:34 PM] Plain Akshay Gitam 🏫: Hii
+[04/09/24, 5:26:44 PM] Plain Akshay Gitam 🏫: Environmental studies ka quiz attend kar
+‎[04/09/24, 5:29:18 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[04/09/24, 5:31:00 PM] Joel💲: Okok
+[04/09/24, 6:05:49 PM] Plain Akshay Gitam 🏫: Swayam aap mein bhi kar attend kar quiz -6 aur 7 ..
+[04/09/24, 6:06:30 PM] Plain Akshay Gitam 🏫: 7 th wala g-learn mein nhi hai sirf aap mein h attend kar
+[04/09/24, 6:13:12 PM] Joel💲: Okay
+‎[04/09/24, 6:48:23 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[04/09/24, 9:32:15 PM] Joel💲: ‎image omitted
+‎[04/09/24, 9:32:15 PM] Joel💲: ‎image omitted
+‎[04/09/24, 9:34:47 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[04/09/24, 9:34:47 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[04/09/24, 9:35:20 PM] Plain Akshay Gitam 🏫: Important questions hai socialogy ke padhle Daisy barman maam ke
+[04/09/24, 9:35:41 PM] Joel💲: Ha Mai be liya tha
+[04/09/24, 9:35:57 PM] Plain Akshay Gitam 🏫: Hm
+[04/09/24, 9:36:21 PM] Plain Akshay Gitam 🏫: Indu bheji isliye bheja ta
+[04/09/24, 9:36:40 PM] Plain Akshay Gitam 🏫: Sumeet ko pata hai  ye questions?
+[04/09/24, 9:36:54 PM] Joel💲: Be
+[04/09/24, 9:37:02 PM] Joel💲: Vo topics hai
+[04/09/24, 9:37:12 PM] Plain Akshay Gitam 🏫: Hm
+[04/09/24, 9:37:23 PM] Joel💲: Usko be bej
+[04/09/24, 9:37:54 PM] Joel💲: Bai vo quiz attend Kara ?
+[04/09/24, 9:38:02 PM] Joel💲: Sumeet?
+[04/09/24, 9:38:16 PM] Plain Akshay Gitam 🏫: Ha kiya..!
+[04/09/24, 9:38:26 PM] Joel💲: Ok
+[04/09/24, 9:38:37 PM] Joel💲: Dlc assignment half answers
+[04/09/24, 9:38:41 PM] Joel💲: Likith ka
+[04/09/24, 9:38:59 PM] Plain Akshay Gitam 🏫: Done..
+[04/09/24, 9:39:06 PM] Joel💲: Hmm
+‎[04/09/24, 9:40:09 PM] Plain Akshay Gitam 🏫: CSEN1071 - DATA COMMUNICATIONS.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:09 PM] Plain Akshay Gitam 🏫: CSEN1071 - DATA COMMUNICATIONS-1.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:10 PM] Plain Akshay Gitam 🏫: CSEN2001 - DATA STRUCTURES.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:10 PM] Plain Akshay Gitam 🏫: CSEN2001 - DATA STRUCTURES-1.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:11 PM] Plain Akshay Gitam 🏫: PHYS1021 - PRINCIPLES OF QUANTUM MECHANICS.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:12 PM] Plain Akshay Gitam 🏫: MATH2291 - LINEAR ALGEBRA-1.pdf • ‎4 pages ‎document omitted
+‎[04/09/24, 9:40:12 PM] Plain Akshay Gitam 🏫: CSEN1051 - DIGITAL LOGIC CIRCUITS(2).pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:13 PM] Plain Akshay Gitam 🏫: PHYS1021 - PRINCIPLES OF QUANTUM MECHANICS-1.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:13 PM] Plain Akshay Gitam 🏫: CSEN1051 - DIGITAL LOGIC CIRCUITS-1.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:14 PM] Plain Akshay Gitam 🏫: MATH2311 - NUMBER THEORY.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:14 PM] Plain Akshay Gitam 🏫: MATH2311 - NUMBER THEORY-1.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:15 PM] Plain Akshay Gitam 🏫: MATH2291 - LINEAR ALGEBRA.pdf • ‎2 pages ‎document omitted
+‎[04/09/24, 9:40:16 PM] Plain Akshay Gitam 🏫: CSEN1051 - DIGITAL LOGIC CIRCUITS.pdf • ‎2 pages ‎document omitted
+[04/09/24, 9:40:35 PM] Joel💲: Kya hai
+[04/09/24, 9:41:01 PM] Plain Akshay Gitam 🏫: Previous year question papers
+[04/09/24, 9:42:10 PM] Joel💲: Be abee time hai na
+[04/09/24, 9:42:13 PM] Joel💲: 16 na
+[04/09/24, 9:42:41 PM] Plain Akshay Gitam 🏫: Haa bhai pata hai chup rakh le baadme kaam aayinge
+[04/09/24, 9:42:48 PM] Joel💲: Ok
+[05/09/24, 10:09:44 AM] Plain Akshay Gitam 🏫: Be
+[05/09/24, 10:09:58 AM] Plain Akshay Gitam 🏫: Sir dekh kya msg kiya ‎<This message was edited>
+[05/09/24, 10:10:22 AM] Plain Akshay Gitam 🏫: Attend the program first
+[05/09/24, 10:10:30 AM] Plain Akshay Gitam 🏫: Group mein dekh😅
+[05/09/24, 10:11:58 AM] Joel💲: 🥲
+[05/09/24, 10:12:06 AM] Joel💲: Jande
+[05/09/24, 10:13:10 AM] Plain Akshay Gitam 🏫: Be ek kaam karinge group me happy teachers day bolke msg dalinge😅
+[05/09/24, 10:13:26 AM] Plain Akshay Gitam 🏫: Sir kush hoke sub ko attendance deta😅
+[05/09/24, 10:13:26 AM] Joel💲: Nakko be
+[05/09/24, 10:13:34 AM] Joel💲: 😂
+[05/09/24, 11:31:18 AM] Joel💲: Attendance check kar😎
+[05/09/24, 7:21:08 PM] Plain Akshay Gitam 🏫: Hi
+‎[05/09/24, 7:21:44 PM] Plain Akshay Gitam 🏫: LA-Unit-1.pdf • ‎35 pages ‎document omitted
+‎[05/09/24, 7:21:44 PM] Plain Akshay Gitam 🏫: LA-Unit-2.pdf • ‎21 pages ‎document omitted
+‎[05/09/24, 7:21:45 PM] Plain Akshay Gitam 🏫: LA-Unit-3.pdf • ‎45 pages ‎document omitted
+‎[05/09/24, 7:21:45 PM] Plain Akshay Gitam 🏫: NT-Unit-1.pdf • ‎37 pages ‎document omitted
+‎[05/09/24, 7:21:45 PM] Plain Akshay Gitam 🏫: NT-Unit-2.pdf • ‎34 pages ‎document omitted
+‎[05/09/24, 7:21:46 PM] Plain Akshay Gitam 🏫: NT-Unit-3.pdf • ‎20 pages ‎document omitted
+[06/09/24, 9:03:12 AM] Joel💲: British Council
+
+https://learnenglish.britishcouncil.org/english-levels/online-english-level-test
+[06/09/24, 2:20:29 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[06/09/24, 2:20:36 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[06/09/24, 2:21:44 PM] Joel💲: Ha
+[06/09/24, 2:22:03 PM] Plain Akshay Gitam 🏫: Thank youuuuuu be
+[06/09/24, 2:22:15 PM] Joel💲: Ja be ‎<This message was edited>
+[06/09/24, 2:22:34 PM] Joel💲: Thankyou kate
+‎[09/09/24, 8:27:41 AM] Joel💲: ‎image omitted
+‎[09/09/24, 8:27:41 AM] Joel💲: ‎image omitted
+‎[09/09/24, 8:27:41 AM] Joel💲: ‎image omitted
+[09/09/24, 10:07:51 AM] Joel💲: *REMINDER*
+
+*update on Stepping Stone program Meeting*
+
+Dear students,
+
+As previously informed, please join the meeting via the below link 5 minutes prior to the scheduled start time. The meeting will commence exactly at 11:00 AM.
+
+https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTEwOTQ2M2UtMDUxZC00OTM1LWE0NzMtMDVjODQ4OTRhMGQy%40thread.v2/0?context=%7b%22Tid%22%3a%22de08c407-19b9-427d-9fe8-edf254300ca7%22%2c%22Oid%22%3a%22d9a6de8b-80e6-4831-9906-eb14fb6f3130%22%7d
+
+Note: Attendance is mandatory for all 2nd-year students to join.
+
+Regards,
+CGCB
+[10/09/24, 8:40:28 AM] Joel💲: Bhai
+[10/09/24, 8:40:36 AM] Joel💲: Class Mai kya kare
+[10/09/24, 8:42:01 AM] Plain Akshay Gitam 🏫: Classs lere ma'am kuch nhi
+[10/09/24, 8:42:39 AM] Joel💲: Ok
+[10/09/24, 8:55:34 AM] Plain Akshay Gitam 🏫: DLC ko aara
+[10/09/24, 8:55:38 AM] Plain Akshay Gitam 🏫: ?
+[10/09/24, 9:37:54 AM] Joel💲: Be
+[10/09/24, 9:37:59 AM] Joel💲: Mam kya karre
+[10/09/24, 9:39:33 AM] Plain Akshay Gitam 🏫: Kuch nhi karre be
+[10/09/24, 9:39:59 AM] Plain Akshay Gitam 🏫: Baithe maam bhi ek problem diye solve karo bolke
+[10/09/24, 9:40:18 AM] Joel💲: Okk
+[10/09/24, 10:11:27 AM] Plain Akshay Gitam 🏫: ‎Missed voice call, ‎Click to call back
+[10/09/24, 10:12:27 AM] Plain Akshay Gitam 🏫: Hii
+[10/09/24, 10:12:31 AM] Plain Akshay Gitam 🏫: Kidar h?
+[10/09/24, 10:37:58 AM] Joel💲: Pg
+[10/09/24, 10:38:04 AM] Joel💲: Kya hua
+[10/09/24, 10:39:12 AM] Plain Akshay Gitam 🏫: Wo ma'am extra class li mein nhi gaya extra class ko aur maths class ko bhi nhi jaara
+[10/09/24, 10:39:27 AM] Joel💲: Okk
+[10/09/24, 10:39:39 AM] Plain Akshay Gitam 🏫: Tu jaara?
+[10/09/24, 10:39:53 AM] Joel💲: Nahi
+[10/09/24, 10:40:03 AM] Plain Akshay Gitam 🏫: Okay
+[10/09/24, 10:44:58 AM] Plain Akshay Gitam 🏫: ‎Voice call, ‎Answered on other device
+[10/09/24, 12:40:15 PM] Joel💲: Kaha
+[10/09/24, 12:40:18 PM] Joel💲: Hai?
+[10/09/24, 1:10:00 PM] Plain Akshay Gitam 🏫: room mein
+[10/09/24, 1:10:18 PM] Plain Akshay Gitam 🏫: kya hua
+[10/09/24, 1:16:20 PM] Plain Akshay Gitam 🏫: tu kidar haii?
+[10/09/24, 1:16:24 PM] Plain Akshay Gitam 🏫: ‎Voice call, ‎Answered on other device
+‎[10/09/24, 3:13:24 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[10/09/24, 3:13:24 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[11/09/24, 12:10:45 PM] Plain Akshay Gitam 🏫: 8586018106
+[11/09/24, 12:10:50 PM] Plain Akshay Gitam 🏫: Daizy barman
+[11/09/24, 1:22:35 PM] Plain Akshay Gitam 🏫: hi
+[11/09/24, 1:22:55 PM] Joel💲: Hello
+[11/09/24, 1:23:07 PM] Joel💲: Mai pg ko Aya be
+[11/09/24, 1:23:15 PM] Joel💲: 1,15 ko
+[11/09/24, 1:23:39 PM] Plain Akshay Gitam 🏫: mera phone?
+[11/09/24, 1:24:10 PM] Joel💲: Akash ke pass ee hai
+[11/09/24, 1:24:42 PM] Plain Akshay Gitam 🏫: haa
+[11/09/24, 1:25:08 PM] Plain Akshay Gitam 🏫: pg ko aa idar
+[11/09/24, 1:25:08 PM] Joel💲: Hmm
+[11/09/24, 1:25:22 PM] Joel💲: Kyu
+[11/09/24, 1:25:29 PM] Plain Akshay Gitam 🏫: chup
+[11/09/24, 1:25:35 PM] Joel💲: Aa bhai
+[11/09/24, 1:25:45 PM] Joel💲: Mer soru abb
+[11/09/24, 1:26:03 PM] Joel💲: Nahi toh bahiya call karte ko banglore Jana
+[11/09/24, 1:26:15 PM] Plain Akshay Gitam 🏫: good night
+[11/09/24, 1:26:45 PM] Joel💲: ..
+[11/09/24, 1:27:16 PM] Plain Akshay Gitam 🏫: kyu?
+[11/09/24, 1:27:47 PM] Joel💲: Chup
+[11/09/24, 1:28:51 PM] Plain Akshay Gitam 🏫: bhai
+[11/09/24, 1:29:30 PM] Joel💲: Ha
+[11/09/24, 1:29:49 PM] Plain Akshay Gitam 🏫: gopi ko call kar 3:50 ko
+[11/09/24, 1:30:08 PM] Plain Akshay Gitam 🏫: mera phone leke aata akash ke pass se
+[11/09/24, 1:30:53 PM] Joel💲: Okay
+[11/09/24, 1:30:59 PM] Plain Akshay Gitam 🏫: un idar aaya toh tu aa idar pg ko
+[11/09/24, 1:31:14 PM] Plain Akshay Gitam 🏫: 205 me
+[11/09/24, 1:31:32 PM] Joel💲: Ok
+[11/09/24, 1:31:41 PM] Joel💲: Mai tu sotu😁
+[11/09/24, 1:31:50 PM] Plain Akshay Gitam 🏫: 😅
+[11/09/24, 1:31:59 PM] Plain Akshay Gitam 🏫: aisa mat kar ba
+[11/09/24, 1:32:40 PM] Joel💲: Akash aur Gopi same class kya
+[11/09/24, 1:32:43 PM] Joel💲: Tu bi?
+[11/09/24, 1:33:01 PM] Plain Akshay Gitam 🏫: haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[11/09/24, 1:33:08 PM] Joel💲: Ok
+[11/09/24, 1:33:13 PM] Joel💲: Usko message kar
+[11/09/24, 1:33:18 PM] Joel💲: Bol usko
+[11/09/24, 1:33:46 PM] Plain Akshay Gitam 🏫: be
+[11/09/24, 1:34:03 PM] Joel💲: Ha
+[11/09/24, 1:34:23 PM] Plain Akshay Gitam 🏫: mein akash ko bola but gopi ek baar call karke bol bolra
+[11/09/24, 1:35:02 PM] Joel💲: Ok
+[11/09/24, 1:35:18 PM] Plain Akshay Gitam 🏫: so mat
+[11/09/24, 1:35:29 PM] Plain Akshay Gitam 🏫: 😅
+[11/09/24, 1:57:25 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[11/09/24, 1:57:56 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[11/09/24, 2:00:01 PM] Plain Akshay Gitam 🏫: hii
+[11/09/24, 2:01:03 PM] Plain Akshay Gitam 🏫: Address lasa pg block A room number 205
+[11/09/24, 7:42:09 PM] Joel💲: Quiz ke answers bej
+[11/09/24, 7:42:32 PM] Plain Akshay Gitam 🏫: Nhi kiya
+[11/09/24, 7:42:48 PM] Joel💲: Kar
+[11/09/24, 7:42:48 PM] Joel💲: Be
+[11/09/24, 7:43:03 PM] Plain Akshay Gitam 🏫: Yashwant ko msg kar
+[11/09/24, 7:45:46 PM] Joel💲: Tu kar be
+[11/09/24, 7:45:53 PM] Joel💲: Agav karta na
+[11/09/24, 7:46:25 PM] Plain Akshay Gitam 🏫: Bhai sachme mein nhi kiya yashwant kiya rahta un bhejta
+[11/09/24, 7:46:56 PM] Joel💲: Message kar
+[11/09/24, 7:47:04 PM] Joel💲: Be
+[11/09/24, 7:47:17 PM] Joel💲: Accha baccha hai dek
+[11/09/24, 7:47:18 PM] Plain Akshay Gitam 🏫: Ha karta hoon ruk
+‎[11/09/24, 7:47:35 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[11/09/24, 7:47:58 PM] Plain Akshay Gitam 🏫: Be tu wo shocking friends group mein nhi h?
+[11/09/24, 7:48:09 PM] Plain Akshay Gitam 🏫: First year mein banaye the dek wo
+[11/09/24, 7:53:52 PM] Joel💲: Ha
+[11/09/24, 7:53:56 PM] Joel💲: Kya kua
+[11/09/24, 7:54:17 PM] Plain Akshay Gitam 🏫: Usmein wo answers send kiye the forward kiya tujhe
+[11/09/24, 7:56:08 PM] Joel💲: Vo mera glitch kua
+[11/09/24, 7:56:09 PM] Joel💲: Exit kia
+[11/09/24, 7:56:17 PM] Joel💲: Lekin abebe bathatha
+[11/09/24, 9:03:41 PM] Joel💲: 1. What challenges does Beteille identify for sociologists
+studying religion?
+[11/09/24, 9:03:41 PM] Joel💲: 2.Discuss the three phases of Rites of Passage.
+[11/09/24, 9:03:42 PM] Joel💲: 3. How does Turner interpret the concept of &quot;liminality&quot; in
+the context of Ndembu rituals?
+[11/09/24, 9:03:42 PM] Joel💲: 4. What are the different approaches to the sociological study of
+religion according to Andre Beteille?
+[11/09/24, 9:03:42 PM] Joel💲: 5. How do we study religion sociologically, according to Andre
+Beteille? How is it different from a theological perspective?
+[11/09/24, 9:03:43 PM] Joel💲: 6. Discuss the 3 important rites of passage as understood by Van
+Gennep with examples. Do you believe that they help transition
+people from one stage of their lives to the other?
+[11/09/24, 9:03:43 PM] Joel💲: 7. What is the relevance of myths in religion?
+[11/09/24, 9:03:43 PM] Joel💲: 8. How does Turner expand on Van Gennep’s understanding of
+the liminal period? What does liminal space signify for
+Turner?
+[11/09/24, 9:03:44 PM] Joel💲: 9. Elaborate on the interpretative perspective to study religion.
+[11/09/24, 9:03:44 PM] Joel💲: 10. How does critical perspective analyse the role of religion in society?
+[12/09/24, 1:08:33 PM] Plain Akshay Gitam 🏫: ‎Missed voice call, ‎Click to call back
+[12/09/24, 1:08:51 PM] Joel💲: Kuch nahi
+[12/09/24, 1:40:36 PM] Joel💲: 426
+[12/09/24, 2:50:53 PM] Plain Akshay Gitam 🏫: hlo
+[12/09/24, 2:51:04 PM] Plain Akshay Gitam 🏫: kahan haii
+[12/09/24, 2:51:06 PM] Plain Akshay Gitam 🏫: ‎Missed voice call, ‎Click to call back
+[12/09/24, 2:51:13 PM] Plain Akshay Gitam 🏫: ‎Missed voice call, ‎Click to call back
+[12/09/24, 2:51:21 PM] Joel💲: Jaldi ahh
+[12/09/24, 2:51:22 PM] Joel💲: Be
+‎[12/09/24, 7:45:38 PM] Joel💲: ‎image omitted
+[12/09/24, 7:49:41 PM] Joel💲: a) Subtract (436)10-(349)10 using 2’s complement method.
+‎[12/09/24, 8:05:42 PM] Joel💲: FDLC MODULE 1 - Veena.pdf • ‎23 pages ‎document omitted
+[13/09/24, 11:59:36 AM] Joel💲: Consider the following weighted binary codes and encode the 10 
+decimal digits (i.e. 0,1,…,9)
+[13/09/24, 10:09:12 PM] Joel💲: Binary search send kar
+[13/09/24, 10:13:15 PM] Plain Akshay Gitam 🏫: #include <stdio.h>
+
+int main() {
+    int n, i, ele;
+    
+    // Input the size of the array
+    printf("Enter the size of array: ");
+    scanf("%d", &n);
+    
+    int a[n];
+    
+    // Input the elements of the array
+    printf("Enter the elements (sorted in ascending order): ");
+    for(i = 0; i < n; i++) {
+        scanf("%d", &a[i]);
+    }
+    
+    // Input the element to be searched
+    printf("Enter the element to be searched: ");
+    scanf("%d", &ele);
+    
+    // Binary search
+    int start = 0, end = n - 1, mid;
+    int found = 0; // Flag to indicate whether the element was found
+    
+    while(start <= end) {
+        mid = (start + end) / 2;
+        
+        if(a[mid] == ele) {
+            found = 1;
+            break;
+        } else if(a[mid] < ele) {
+            start = mid + 1;
+        } else {
+            end = mid - 1;
+        }
+    }
+    
+    if(found) {
+        printf("Element found at position %d\n", mid +1);
+    } else {
+        printf("Element not found\n");
+    }
+    
+    return 0;
+}
+[13/09/24, 10:16:16 PM] Joel💲: Be konsa hai
+[13/09/24, 10:16:25 PM] Joel💲: Correct send Karr be
+[13/09/24, 10:16:26 PM] Plain Akshay Gitam 🏫: Binary search
+[13/09/24, 10:16:30 PM] Joel💲: .
+[13/09/24, 10:17:14 PM] Plain Akshay Gitam 🏫: Bhai tu ek baar likh le note book mein
+[13/09/24, 10:18:28 PM] Plain Akshay Gitam 🏫: // camand mat likh
+[13/09/24, 10:18:50 PM] Joel💲: Tu likar bej
+[13/09/24, 10:18:55 PM] Plain Akshay Gitam 🏫: 🙏🏻
+[13/09/24, 10:19:05 PM] Plain Akshay Gitam 🏫: Mein fresh hora be
+[13/09/24, 10:19:14 PM] Plain Akshay Gitam 🏫: Fresh hoke karta hoon ruk
+[13/09/24, 10:19:30 PM] Plain Akshay Gitam 🏫: Bhaii
+[13/09/24, 10:19:48 PM] Plain Akshay Gitam 🏫: Sumeet ko socialogy question papers chahiye kate be
+[13/09/24, 10:19:51 PM] Plain Akshay Gitam 🏫: Bhej
+[13/09/24, 10:19:56 PM] Plain Akshay Gitam 🏫: Usko
+[13/09/24, 10:20:37 PM] Joel💲: Merepass nahi hai
+[13/09/24, 11:08:05 PM] Plain Akshay Gitam 🏫: #include <stdio.h>
+
+int main() {
+    int n, i, ele;
+    
+printf("Enter the size of array: ");
+    scanf("%d", &n);
+    
+    int a[n];
+    
+    
+    printf("Enter the elements (sorted in ascending order): ");
+    for(i = 0; i < n; i++) {
+        scanf("%d", &a[i]);
+    }
+    
+    
+    printf("Enter the element to be searched: ");
+    scanf("%d", &ele);
+    
+    
+    int start = 0, end = n - 1, mid;
+    int found = 0; // Flag to indicate whether the element was found
+    
+    while(start <= end) {
+        mid = (start + end) / 2;
+        
+        if(a[mid] == ele) {
+            found = 1;
+            break;
+        } else if(a[mid] < ele) {
+            start = mid + 1;
+        } else {
+            end = mid - 1;
+        }
+    }
+    
+    if(found) {
+        printf("Element found at position %d\n", mid +1);
+    } else {
+        printf("Element not found\n");
+    }
+    
+    return 0;
+}
+[13/09/24, 11:08:34 PM] Plain Akshay Gitam 🏫: Binary search
+[13/09/24, 11:09:23 PM] Plain Akshay Gitam 🏫: Kya kya practice kiya?
+[13/09/24, 11:09:41 PM] Plain Akshay Gitam 🏫: 🙄
+[13/09/24, 11:31:59 PM] Plain Akshay Gitam 🏫: Linear search is a simple search algorithm that sequentially checks each element of a list or array until the desired element is found or the list ends.
+[13/09/24, 11:32:35 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[13/09/24, 11:33:57 PM] Joel💲: Kya pada ab tak
+[13/09/24, 11:35:21 PM] Plain Akshay Gitam 🏫: Binary search is an efficient search algorithm used to find the position of a target element in a sorted list or array. The algorithm works by repeatedly dividing the search interval in half. It compares the target value to the middle element of the array
+[13/09/24, 11:35:31 PM] Joel💲: ..
+[13/09/24, 11:36:07 PM] Plain Akshay Gitam 🏫: Kuch nhi pada phone use karra dekh idar bhohut distrubance hai ba 🥲
+[13/09/24, 11:36:27 PM] Joel💲: Okkk
+[13/09/24, 11:36:31 PM] Joel💲: All the best
+[13/09/24, 11:36:39 PM] Plain Akshay Gitam 🏫: Kal udar aake hi padhta nhi toh subhe 5 baje uth ke padhta
+[13/09/24, 11:36:44 PM] Plain Akshay Gitam 🏫: 🙄
+[13/09/24, 11:36:47 PM] Joel💲: Instagram Pe kya beja
+[13/09/24, 11:37:16 PM] Plain Akshay Gitam 🏫: Wo socialogy imp questions wo indu bheji thi
+[13/09/24, 11:37:55 PM] Joel💲: Okk
+[13/09/24, 11:38:01 PM] Joel💲: Usko kon beje
+[13/09/24, 11:38:10 PM] Plain Akshay Gitam 🏫: Nhi mlm
+[13/09/24, 11:38:15 PM] Joel💲: Puch
+[13/09/24, 11:38:34 PM] Plain Akshay Gitam 🏫: Chup padh be
+[13/09/24, 11:38:51 PM] Joel💲: Nahi be
+[13/09/24, 11:38:53 PM] Joel💲: Puch
+[13/09/24, 11:39:07 PM] Plain Akshay Gitam 🏫: Nhi puchra
+[13/09/24, 11:39:27 PM] Joel💲: Ku kar be
+[13/09/24, 11:39:35 PM] Joel💲: Ku toh ranede
+[13/09/24, 11:44:31 PM] Plain Akshay Gitam 🏫: Be
+[13/09/24, 11:44:48 PM] Plain Akshay Gitam 🏫: Wo pavan send karya kate dekh
+[13/09/24, 11:45:20 PM] Plain Akshay Gitam 🏫: Agar wo questions padha toh related sub questions ke answers likh sakte kate dekh
+[14/09/24, 3:06:25 PM] Joel💲: If hamming code bit sequence is 01010101010101, write correct bit 
+sequence with (i) Even parity (ii) Odd parity.
+‎[14/09/24, 3:45:18 PM] Joel💲: CSEN1051 - DIGITAL LOGIC CIRCUITS(2).pdf • ‎2 pages ‎document omitted
+‎[14/09/24, 3:45:18 PM] Joel💲: CSEN1051 - DIGITAL LOGIC CIRCUITS.pdf • ‎2 pages ‎document omitted
+‎[14/09/24, 3:45:18 PM] Joel💲: CSEN1051 - DIGITAL LOGIC CIRCUITS1.pdf • ‎2 pages ‎document omitted
+[14/09/24, 6:34:52 PM] Joel💲: What is data structure and types
+[14/09/24, 6:34:55 PM] Joel💲: Send the answer
+[14/09/24, 8:06:23 PM] Plain Akshay Gitam 🏫: #include <stdio.h>
+#include <stdlib.h>
+
+// Define the structure for a node in the linked list
+struct Node {
+    int data;
+    struct Node* next;
+};
+
+// Function to create a new node
+struct Node* createNode(int data) {
+    struct Node* newNode = (struct Node*)malloc(sizeof(struct Node));
+    newNode->data = data;
+    newNode->next = NULL;
+    return newNode;
+}
+
+// Function to insert a new node at the beginning of the linked list
+void insertAtBeginning(struct Node** head, int data) {
+    struct Node* newNode = createNode(data);
+    newNode->next = *head;
+    *head = newNode;
+}
+
+// Function to print the linked list
+void printList(struct Node* head) {
+    struct Node* temp = head;
+    while (temp != NULL) {
+        printf("%d -> ", temp->data);
+        temp = temp->next;
+    }
+    printf("NULL\n");
+}
+
+int main() {
+    struct Node* head = NULL;
+
+    insertAtBeginning(&head, 10);
+    insertAtBeginning(&head, 20);
+    insertAtBeginning(&head, 30);
+
+    printf("Linked List: ");
+    printList(head);
+
+    // Free the allocated memory
+    struct Node* temp;
+    while (head != NULL) {
+        temp = head;
+        head = head->next;
+        free(temp);
+    }
+
+    return 0;
+}
+[14/09/24, 8:15:39 PM] Joel💲: Konsa
+[14/09/24, 8:18:49 PM] Plain Akshay Gitam 🏫: Insert at beginning
+[14/09/24, 8:19:19 PM] Joel💲: 😒
+[14/09/24, 8:19:26 PM] Joel💲: End is dusra hai kya
+[14/09/24, 8:22:05 PM] Plain Akshay Gitam 🏫: Haa 🥲
+[14/09/24, 8:22:26 PM] Plain Akshay Gitam 🏫: Bhai ye bhohut dimag kharab hora be
+[14/09/24, 8:27:37 PM] Joel💲: ‎You deleted this message.
+[14/09/24, 8:27:51 PM] Joel💲: ‎You deleted this message.
+[14/09/24, 8:28:17 PM] Joel💲: ‎You sent a view once message. For added privacy, you can only open it on your phone.
+[14/09/24, 8:28:31 PM] Joel💲: ‎You sent a view once message. For added privacy, you can only open it on your phone.
+‎[14/09/24, 8:28:52 PM] Joel💲: ‎image omitted
+‎[14/09/24, 8:29:04 PM] Joel💲: ‎image omitted
+‎[14/09/24, 8:29:55 PM] Joel💲: ‎image omitted
+‎[14/09/24, 8:39:35 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[14/09/24, 8:41:16 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[14/09/24, 8:44:33 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[14/09/24, 9:20:56 PM] Joel💲: Scientific calculator ka price kya hai
+[14/09/24, 9:44:16 PM] Plain Akshay Gitam 🏫: 600-1000
+[14/09/24, 9:46:10 PM] Joel💲: 🤯
+[14/09/24, 9:46:21 PM] Joel💲: Kya be ye
+[14/09/24, 9:57:34 PM] Plain Akshay Gitam 🏫: Ha ba 🥲
+[14/09/24, 9:57:58 PM] Joel💲: Hmm
+[14/09/24, 10:11:03 PM] Joel💲: Infix to postfix
+[14/09/24, 10:14:29 PM] Plain Akshay Gitam 🏫: https://youtu.be/vXPL6UavUeA?si=kwfRBIlbKLZ-yjnA
+[14/09/24, 10:22:04 PM] Joel💲: Samaj me nahi ara be
+[14/09/24, 10:22:23 PM] Plain Akshay Gitam 🏫: Mein samjha ta
+[14/09/24, 10:22:24 PM] Plain Akshay Gitam 🏫: Kal
+[14/09/24, 10:22:35 PM] Joel💲: Ok
+[14/09/24, 10:23:41 PM] Plain Akshay Gitam 🏫: Bhai 
+comparison ✅ 
+Advantages and disadvantages ✅ 
+Applications of linked list ✅ 
+Infix to postfix done ✅
+[14/09/24, 10:23:57 PM] Plain Akshay Gitam 🏫: Is something Remaining?
+[14/09/24, 10:31:39 PM] Joel💲: Link list
+[14/09/24, 10:31:43 PM] Joel💲: Circular link list
+[14/09/24, 10:31:50 PM] Joel💲: Singly link list
+[14/09/24, 10:31:54 PM] Joel💲: Doubly link list
+[14/09/24, 10:33:22 PM] Plain Akshay Gitam 🏫: Only Definitions?
+[14/09/24, 10:34:24 PM] Joel💲: Programs
+[14/09/24, 10:34:43 PM] Plain Akshay Gitam 🏫: Tu karra?
+[14/09/24, 10:34:53 PM] Plain Akshay Gitam 🏫: 👀
+[14/09/24, 10:34:57 PM] Joel💲: Ha
+[14/09/24, 10:35:14 PM] Plain Akshay Gitam 🏫: 🙄
+[14/09/24, 10:35:20 PM] Joel💲: Kya
+[14/09/24, 10:35:31 PM] Joel💲: Uppar dekra
+[14/09/24, 10:35:38 PM] Plain Akshay Gitam 🏫: Thik hai kar
+[14/09/24, 10:35:41 PM] Plain Akshay Gitam 🏫: Program
+[14/09/24, 10:35:45 PM] Joel💲: Edar dek be
+[14/09/24, 10:35:49 PM] Joel💲: Seda
+[14/09/24, 10:35:54 PM] Plain Akshay Gitam 🏫: 👀👊🏻
+[14/09/24, 10:36:06 PM] Joel💲: Hmm
+[14/09/24, 10:36:15 PM] Plain Akshay Gitam 🏫: Sachii bol baa
+[14/09/24, 10:36:24 PM] Plain Akshay Gitam 🏫: Programs karra kya
+[14/09/24, 10:36:31 PM] Joel💲: Ha
+[14/09/24, 10:36:34 PM] Joel💲: Almost hua
+[14/09/24, 10:36:46 PM] Plain Akshay Gitam 🏫: ‎Missed voice call, ‎Click to call back
+[14/09/24, 10:36:50 PM] Joel💲: Double link list padhru
+[14/09/24, 10:46:19 PM] Plain Akshay Gitam 🏫: ‎Missed voice call, ‎Click to call back
+[15/09/24, 10:58:06 AM] Joel💲: Ruk be
+‎[15/09/24, 6:15:23 PM] Joel💲: 3 sem hall ticket Joel.pdf • ‎1 page ‎document omitted
+[15/09/24, 6:16:17 PM] Joel💲: Correct hai na dek
+[15/09/24, 6:23:53 PM] Plain Akshay Gitam 🏫: Haa
+[15/09/24, 6:30:19 PM] Joel💲: Ok
+‎[16/09/24, 6:36:46 PM] Joel💲: ‎image omitted
+‎[16/09/24, 7:43:37 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[16/09/24, 7:47:54 PM] Joel💲: ‎image omitted
+[16/09/24, 8:09:45 PM] Plain Akshay Gitam 🏫: In the traditional Indian social structure, **Varna** and **Jati** are two important concepts used to classify people into groups, though they are different.
+
+### **Varna**:
+- **Varna** means "class" or "category" and refers to a broad, ancient classification system in Hindu society.
+- There are **four Varnas**:
+  1. **Brahmins** – priests, teachers, and scholars.
+  2. **Kshatriyas** – warriors, rulers, and administrators.
+  3. **Vaishyas** – merchants, traders, and farmers.
+  4. **Shudras** – laborers and service providers.
+  
+- These groups were not originally based on birth but rather on the type of work people did.
+- Varna is part of the religious texts and is more of a theoretical framework.
+
+### **Jati**:
+- **Jati** means "birth" or "community" and refers to the thousands of **sub-groups** or **castes** within Indian society.
+- Unlike the broader Varna system, **Jati** is very specific to local communities and regions.
+- People are born into their Jati, and traditionally, it determined their occupation, social status, and who they could marry.
+- India has thousands of Jatis, and the system is much more complex and practical than Varna. Jati also interacts with regional cultures, professions, and social hierarchies.
+
+### Differences:
+- **Varna** is a theoretical, larger framework with only four categories, while **Jati** refers to the actual lived social groups with thousands of distinctions.
+- **Varna** is tied to religious ideals, while **Jati** is more localized and practical, linked to real-world professions and communities.
+  
+Over time, the two systems became intertwined, and today people often identify with their **Jati** but sometimes also with a **Varna**.
+[16/09/24, 8:09:54 PM] Plain Akshay Gitam 🏫: Be itna likhe toh bus na?
+[16/09/24, 8:24:00 PM] Joel💲: Hmm
+[16/09/24, 9:02:41 PM] Joel💲: Itna like toh train
+[16/09/24, 9:06:20 PM] Plain Akshay Gitam 🏫: 😅
+[16/09/24, 9:06:55 PM] Plain Akshay Gitam 🏫: bol be
+[16/09/24, 9:07:34 PM] Joel💲: Ha be kafe hai
+[16/09/24, 9:08:09 PM] Joel💲: Answers bej Aisa
+[16/09/24, 9:09:16 PM] Plain Akshay Gitam 🏫: ha
+[16/09/24, 9:13:28 PM] Plain Akshay Gitam 🏫: group mein yes sir bolke dal be
+[16/09/24, 9:14:33 PM] Joel💲: Tek hai sir
+[16/09/24, 9:15:30 PM] Plain Akshay Gitam 🏫: Certainly! The "Aryanization" process refers to a historical theory that suggests how the Aryans, an ancient Indo-European people, influenced the Indian subcontinent. This process is based on historical and linguistic studies and has been a topic of much debate. Here’s a simplified explanation of the concept:
+
+### What is Aryanization?
+
+Aryanization is the idea that a group of people known as the Aryans migrated into the Indian subcontinent and influenced the culture, language, and social structure of the region. This theory mainly revolves around the spread of Indo-European languages and changes in society and culture.
+
+### Who Were the Aryans?
+
+1. **Origin**: The Aryans are believed to have originated in the steppes of Central Asia, possibly around modern-day Iran and southern Russia.
+2. **Language**: They spoke an Indo-European language, which evolved into Sanskrit, the ancient language of India.
+3. **Migration**: Historians believe that around 1500 BCE, the Aryans migrated into the Indian subcontinent.
+
+### The Aryanization Process
+
+1. **Migration and Settlement**:
+   - The Aryans migrated into the Indian subcontinent and settled in the northwestern regions, including what is now Pakistan and northern India.
+   - They moved into the fertile plains of the Indus and Ganges rivers, where they began to establish settlements.
+
+2. **Cultural Influence**:
+   - **Language**: The Aryans brought with them the Sanskrit language, which became the foundation of many Indian languages and literature.
+   - **Religious Beliefs**: They introduced Vedic religion, which was recorded in the Vedas—ancient religious texts. This laid the groundwork for Hinduism.
+   - **Social Structure**: The Aryans developed a social system known as Varna, which later evolved into the caste system. This system categorized people into different groups based on their occupation and roles in society.
+
+3. **Interactions with Local Populations**:
+   - The Aryans interacted with the existing populations, which included various Dravidian and other indigenous groups. This led to a blending of cultures.
+   - Over time, the Aryan culture absorbed and integrated aspects of local cultures, leading to a rich, diverse cultural landscape.
+
+4. **Changes in Society**:
+   - **Agriculture**: The Aryans practiced and spread advanced agricultural techniques.
+   - **Political Structures**: They established kingdoms and empires, which contributed to the political landscape of ancient India.
+
+### Controversies and Modern Understanding
+
+- **Theories and Debates**: The Aryanization theory has been debated and revised over time. Some scholars argue that there wasn’t a large-scale invasion but rather a gradual process of cultural exchange and assimilation.
+- **Genetic Studies**: Modern genetic studies show that the genetic makeup of the Indian population is diverse, indicating a complex history of migration and mixing of different groups.
+
+### Summary
+
+The Aryanization process describes how the Aryans influenced the Indian subcontinent through their migration, language, religion, and social structures. While the traditional theory suggests a major cultural shift, modern research emphasizes a more nuanced view of gradual integration and cultural exchange.\
+[16/09/24, 9:43:31 PM] Joel💲: 3 onth bej be
+[16/09/24, 9:43:34 PM] Joel💲: Bacche
+[16/09/24, 9:46:50 PM] Joel💲: Bey
+[16/09/24, 9:54:06 PM] Joel💲: Beja
+[16/09/24, 9:56:00 PM] Plain Akshay Gitam 🏫: Ek min
+[16/09/24, 9:57:33 PM] Joel💲: Jaldi
+[16/09/24, 9:59:10 PM] Plain Akshay Gitam 🏫: In the accounts of classical and early European travelers, the image of pre-colonial India was often one of fascination and admiration, but also filled with misunderstandings and exoticism.
+
+1. **Wealth and Grandeur**: Many travelers, like the famous Greek historian Megasthenes (who visited India around 300 BCE), wrote about the immense wealth and prosperity of the Indian kingdoms. They marveled at the abundance of gold, spices, and precious stones, as well as the grandeur of Indian cities and royal courts. Travelers like Marco Polo and Ibn Battuta also highlighted India’s rich trade networks and vibrant economy.
+
+2. **Diverse Cultures and Religions**: European travelers were struck by the diversity of cultures, languages, and religions in India. India was home to many different faiths, including Hinduism, Buddhism, and Jainism. The travelers noted the various rituals, festivals, and religious practices that were different from what they had seen in Europe. However, they sometimes misunderstood these traditions or viewed them through a biased lens.
+
+3. **Exoticism and Mysticism**: Many early accounts described India as a land of mysticism, where magic, strange creatures, and fabulous legends were common. For example, they believed that yogis and sages had magical powers and lived in isolation in forests or mountains. India was often portrayed as a land of mystery and wonder, far removed from European realities.
+
+4. **Complex Social Structures**: Some European travelers also commented on the caste system in India, though they often misunderstood it. They observed the strict social hierarchy but sometimes exaggerated or misinterpreted its meaning. 
+
+5. **Advanced Knowledge**: The accounts also praised India’s achievements in science, mathematics, and medicine. India’s knowledge of astronomy, mathematics (especially the concept of zero), and its advances in medicine were acknowledged, although these contributions were sometimes overlooked in later colonial writings.
+
+In summary, the image of pre-colonial India in classical and early European travel accounts was a mix of admiration for its wealth, diversity, and knowledge, but also misconceptions due to cultural differences and limited understanding.
+[16/09/24, 10:23:37 PM] Joel💲: Next bej
+[16/09/24, 10:33:03 PM] Joel💲: Bej be🤯
+[16/09/24, 10:35:49 PM] Plain Akshay Gitam 🏫: 1min
+[16/09/24, 10:48:36 PM] Joel💲: Kaha se beja be
+[16/09/24, 10:50:39 PM] Plain Akshay Gitam 🏫: Chatgpt
+[16/09/24, 10:51:13 PM] Joel💲: Forward Kara tu
+[16/09/24, 10:51:45 PM] Joel💲: Tu chatgpt pe search karke bej be
+[16/09/24, 10:51:52 PM] Joel💲: Aisa answer ana
+[16/09/24, 10:52:01 PM] Joel💲: Ye accha hai padne
+[16/09/24, 10:53:21 PM] Plain Akshay Gitam 🏫: Hm
+[16/09/24, 10:53:42 PM] Joel💲: Bej bahi🤌🏻
+[16/09/24, 10:54:14 PM] Plain Akshay Gitam 🏫: Ruk
+[16/09/24, 10:55:18 PM] Plain Akshay Gitam 🏫: The British colonial administration in India changed over time as they learned how to control and govern a large and diverse population. They developed systems of knowledge and policies to manage the country better. Here’s how this happened:
+
+### Early Period: Learning to Rule
+In the 18th century, when the British East India Company started gaining power in India, they didn’t fully understand Indian culture, laws, or customs. At first, they tried to fit in by learning Indian languages and relying on local rulers to help them govern. British officers even adopted some Indian practices.
+
+### Shift to Direct Rule
+After the 1857 Revolt, known as India’s First War of Independence, the British Crown took control from the East India Company. The British wanted a more centralized and efficient way to rule, so they began collecting detailed information about India’s people, land, and resources. They conducted surveys, took censuses, mapped the country, and studied local laws. This helped them control the economy and population better.
+
+### Need for Control and Order
+The British were interested in keeping control over India so they could benefit from its resources, like raw materials. They introduced new laws, tax systems, and land policies to ensure a steady flow of wealth to Britain. For example, the Permanent Settlement in Bengal changed land ownership to secure regular revenue for the British.
+
+### Understanding Indian Society
+To maintain control, the British studied Indian society closely. They learned about the caste system, religion, and customs to divide and rule more effectively. For instance, they often supported upper-caste groups or created divisions between communities to prevent unity against their rule.
+
+### Modernization and Bureaucracy
+Over time, British administration became more organized and bureaucratic. They introduced Western-style education, railways, postal systems, and legal codes. While these changes modernized India, they also made it easier for the British to govern and connect India to British economic interests.
+
+### Key Reasons for This Knowledge to Develop:
+1. **Efficient Governance**: The British needed to understand India’s land and people to govern better.
+2. **Revenue and Resources**: They needed detailed systems for taxes and land management to extract wealth.
+3. **Control and Stability**: Understanding Indian society helped them keep control by dividing groups and preventing rebellion.
+4. **Modernization**: New infrastructure made it easier to rule and link India to British interests.
+
+In short, the British administrative approach in India evolved to help them control, profit from, and govern the country for the long term. They gathered knowledge about India’s people and resources to rule more effectively.
+[16/09/24, 11:10:32 PM] Joel💲: Next bejjjj
+[16/09/24, 11:12:15 PM] Joel💲: Aa hello Bhai
+[16/09/24, 11:12:21 PM] Joel💲: Last 2 bej bahi
+[16/09/24, 11:14:15 PM] Plain Akshay Gitam 🏫: 5min ruk
+[16/09/24, 11:14:24 PM] Joel💲: 1 min
+[16/09/24, 11:14:52 PM] Plain Akshay Gitam 🏫: 5min
+[16/09/24, 11:14:58 PM] Joel💲: 🤌🏻
+[16/09/24, 11:15:04 PM] Joel💲: 😭
+[16/09/24, 11:18:38 PM] Plain Akshay Gitam 🏫: M.N. Srinivas, a famous Indian sociologist, had three key stages in his academic career:
+
+1. **Study of Caste and Society in India**: Early in his career, Srinivas focused on understanding the caste system. His research in a South Indian village, Rampura, led to his well-known concept of *Brahminization*, showing how lower castes imitate higher caste practices to improve their status.
+
+2. **Concept of Sanskritization**: He later introduced the idea of *Sanskritization*, which describes how lower castes adopt the customs, rituals, and practices of higher castes, especially Brahmins, to gain upward social mobility. This was a significant contribution to understanding caste dynamics.
+
+3. **Focus on Social Change**: Towards the later part of his career, Srinivas shifted his focus to studying broader social changes in India, including urbanization, modernization, and the impact of Western influences on Indian society. He examined how these changes affected traditional structures like the caste system. 
+
+These stages reflect his evolving interest from the detailed study of caste to broader societal transformations in India.
+[16/09/24, 11:21:38 PM] Plain Akshay Gitam 🏫: When sociologists in India talk about the **"plea for contextualization,"** they are asking for the study of Indian society to be done in a way that fits the Indian context, rather than just applying Western ideas and theories. 
+
+In simple terms, they want sociology in India to focus on **Indian problems, cultures, and traditions**. They believe that Indian society is unique, and so it needs its own methods and theories to understand issues like caste, religion, and social change, instead of relying only on ideas developed in the West. This helps make the study of Indian society more relevant and accurate.
+[16/09/24, 11:22:39 PM] Plain Akshay Gitam 🏫: S.C. Dube's work on early and pre-colonial India explores how Indian society functioned before British rule (pre-colonial) and how it started to change as the British arrived (colonial period). In his books, Dube looks at:
+
+1. **Pre-colonial Society**: He discusses traditional Indian society, focusing on the social structures like caste, family, and village life. He examines how religion, local customs, and community bonds shaped everyday life.
+
+2. **Colonial Impact**: Dube explains how British colonial rule affected Indian society. This period brought changes in economics, education, and social structures. The British introduced new laws and systems that slowly changed traditional ways of living.
+
+In simple terms, his work helps understand what Indian society was like before the British arrived and how their rule began to transform it.
+[16/09/24, 11:23:42 PM] Plain Akshay Gitam 🏫: If you’re referring to "Colonial B.S." in simple terms, it might mean **Colonial British Systems** or **Colonial British Society**, which refers to the structures and institutions the British set up when they ruled India. 
+
+During colonial times, the British introduced new ways of governance, law, education, and economy that changed Indian society. These changes often benefitted the British while disrupting traditional Indian systems. For example, they introduced the English language, Western education, and land reforms that altered how Indian people lived and worked.
+
+In short, "Colonial B.S." could refer to the major changes and systems brought by the British during their rule in India.
+[16/09/24, 11:24:25 PM] Plain Akshay Gitam 🏫: A **tribe** is a group of people who live together, often in rural or remote areas, and share a common language, culture, traditions, and history. Tribal communities usually have their own way of life, separate from modern cities, and they rely on nature for their food, shelter, and daily needs. They often have strong family and community bonds, and their customs are passed down through generations.
+
+Ways this response could be better:
+1. I could include specific examples of tribes in India or other parts of the world.
+2. I could explain how tribes differ from other social groups like castes or classes.
+3. I could mention how modernization is affecting tribal communities.
+
+Would you like me to improve or expand on any of these points?
+[16/09/24, 11:25:19 PM] Plain Akshay Gitam 🏫: **Indigenous people** or **Adivasis** are the original inhabitants of a region or country. They are often distinct from the majority population in terms of their culture, language, and traditions. 
+
+In simple terms, they are the **native people** who lived in an area before other groups or societies arrived. In India, Adivasis are the tribal communities who have lived in forests and rural areas for centuries, and they have their own unique ways of life and cultural practices.
+[16/09/24, 11:25:30 PM] Plain Akshay Gitam 🏫: Done dekhh
+[16/09/24, 11:25:35 PM] Joel💲: 👍🏻
+[16/09/24, 11:25:45 PM] Joel💲: Kal tu ech dekana bhai
+[16/09/24, 11:25:52 PM] Plain Akshay Gitam 🏫: 🥺
+[16/09/24, 11:26:17 PM] Plain Akshay Gitam 🏫: Kuch nhi padha be mein
+[16/09/24, 11:26:21 PM] Plain Akshay Gitam 🏫: Sachme
+[16/09/24, 11:26:44 PM] Joel💲: 😒kya hua ba
+[16/09/24, 11:27:24 PM] Plain Akshay Gitam 🏫: Kuch nhi
+[16/09/24, 11:30:03 PM] Joel💲: K
+[16/09/24, 11:30:16 PM] Plain Akshay Gitam 🏫: L
+[16/09/24, 11:30:28 PM] Joel💲: K
+[16/09/24, 11:30:48 PM] Plain Akshay Gitam 🏫: Continue alphabets
+[16/09/24, 11:30:51 PM] Plain Akshay Gitam 🏫: L
+[16/09/24, 11:31:01 PM] Joel💲: Mnoparspupwxyz
+[16/09/24, 11:31:32 PM] Plain Akshay Gitam 🏫: All in capital letters
+[16/09/24, 11:31:35 PM] Joel💲: Jalat hai mat bol be
+[16/09/24, 11:31:42 PM] Joel💲: Chup pad be
+[16/09/24, 11:31:57 PM] Plain Akshay Gitam 🏫: Hm
+[16/09/24, 11:31:59 PM] Plain Akshay Gitam 🏫: K
+[16/09/24, 11:32:06 PM] Joel💲: 1
+[16/09/24, 11:32:20 PM] Joel💲: 2
+[16/09/24, 11:32:20 PM] Plain Akshay Gitam 🏫: Ha aisa karke bhej
+[16/09/24, 11:32:26 PM] Joel💲: 3
+[16/09/24, 11:32:41 PM] Joel💲: 4
+[16/09/24, 11:32:46 PM] Joel💲: 5
+[16/09/24, 11:32:55 PM] Joel💲: 6
+[16/09/24, 11:33:11 PM] Plain Akshay Gitam 🏫: Ek ans nhi bheja dekh konsa ki
+[16/09/24, 11:33:34 PM] Joel💲: 7
+[16/09/24, 11:34:46 PM] Plain Akshay Gitam 🏫: Next?
+[16/09/24, 11:35:04 PM] Joel💲: 8
+[16/09/24, 11:35:18 PM] Plain Akshay Gitam 🏫: ..
+[16/09/24, 11:35:41 PM] Joel💲: Okk
+[17/09/24, 10:46:11 AM] Joel💲: .
+[17/09/24, 10:47:06 AM] Joel💲: .
+[17/09/24, 11:52:00 AM] Joel💲: Development of Indian sociology
+[17/09/24, 11:54:19 AM] Plain Akshay Gitam 🏫: The development of Indian sociology can be understood as the study of Indian society, its traditions, and how it changes over time. It grew from efforts to understand social issues in India like caste, religion, family, and economic conditions.
+
+### Key phases of development:
+1. **Colonial Period**: During British rule, Western scholars, including British administrators, studied Indian society mainly to understand and control it better. Their focus was mostly on caste, religion, and village life.
+   
+2. **Post-Independence**: After 1947, Indian scholars took the lead in developing sociology. They started studying Indian society from an Indian perspective, focusing on problems like poverty, inequality, and social change. 
+
+3. **Modern Sociology**: Today, sociology in India looks at many topics like urbanization, globalization, women’s rights, and technology's role in society. Indian sociologists now blend both Western theories and local knowledge to understand Indian social issues.
+
+Overall, Indian sociology has evolved by focusing on Indian experiences and using both traditional and modern approaches to understand its diverse society.
+[17/09/24, 9:40:09 PM] Joel💲: ‎You deleted this message.
+[17/09/24, 9:40:30 PM] Joel💲: ‎You deleted this message.
+‎[17/09/24, 9:41:07 PM] Joel💲: ‎image omitted
+‎[17/09/24, 9:41:08 PM] Joel💲: ‎image omitted
+[17/09/24, 9:41:13 PM] Plain Akshay Gitam 🏫: Bhej ba
+[17/09/24, 9:50:16 PM] Joel💲: Kya hua be
+[17/09/24, 10:41:54 PM] Plain Akshay Gitam 🏫: ‎Missed video call, ‎Click to call back
+[17/09/24, 10:51:00 PM] Joel💲: Bej
+[17/09/24, 11:00:14 PM] Joel💲: Bej be
+[17/09/24, 11:00:17 PM] Joel💲: Tu kya
+‎[17/09/24, 11:05:31 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[17/09/24, 11:05:32 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[17/09/24, 11:06:01 PM] Plain Akshay Gitam 🏫: Bhai bhohut mahenat kiya😭
+[17/09/24, 11:07:48 PM] Joel💲: Oook
+[17/09/24, 11:14:01 PM] Plain Akshay Gitam 🏫: Find the remainder of 4165 upon division by 7
+‎[17/09/24, 11:14:43 PM] Plain Akshay Gitam 🏫: ‎image omitted
+[17/09/24, 11:22:10 PM] Plain Akshay Gitam 🏫: Farmats theorem bhej
+[17/09/24, 11:22:18 PM] Plain Akshay Gitam 🏫: Tu likha so
+[17/09/24, 11:22:33 PM] Joel💲: Kya be nahi likha
+[18/09/24, 5:56:34 PM] Joel💲: Guided and unguided medium- characteristics, different types, applications, advantages.(scenario based questions based on applications)
+[18/09/24, 5:56:42 PM] Plain Akshay Gitam 🏫: ### Module 1: Data Communications and Networks
+
+---
+
+#### **1. Communication Model:**
+The communication model is a simplified representation of how data is transmitted between two entities (such as devices or computers) in a network. The basic elements include:
+
+- **Sender**: The device or system sending the message.
+- **Receiver**: The device or system receiving the message.
+- **Message**: The data or information being transmitted.
+- **Medium**: The channel through which the message travels (e.g., cables, radio waves).
+- **Protocol**: Rules that govern how the communication should happen.
+  
+**Example:**  
+When you send an email (Sender), it travels through the internet (Medium) and is received by the recipient's device (Receiver). The format of the email is determined by protocols like SMTP (for sending emails) or POP3 (for receiving emails).
+
+---
+
+#### **2. Data Communications:**
+Data communication is the process of transferring data or information between two or more devices through some form of transmission medium, like a cable or wirelessly. The goal is to ensure accurate and efficient data transfer.
+
+**Key Elements:**
+- **Source**: Where the data originates.
+- **Destination**: Where the data is sent.
+- **Transmission Medium**: The physical path (like fiber optics or radio waves) used to transfer data.
+- **Signal**: The electrical or optical impulses used to encode and transmit data.
+
+---
+
+#### **3. Communication Task:**
+A communication task refers to specific actions that occur during data transmission, including encoding data, transmitting it through a medium, and ensuring it is received and understood correctly at the destination.
+
+---
+
+### **Networks: Types and Applications**
+
+---
+
+#### **1. Types of Networks:**
+- **LAN (Local Area Network)**: A small network within a specific area, like an office or school. **Example**: Computers in a classroom connected to a central printer.
+- **WAN (Wide Area Network)**: A network that spans a large geographical area, like the internet. **Example**: A company’s headquarters in New York connected to its branch offices in London and Tokyo.
+- **MAN (Metropolitan Area Network)**: A network that covers a city or a large campus. **Example**: A university campus network.
+- **PAN (Personal Area Network)**: A very small network covering the range of an individual, typically using Bluetooth. **Example**: Connecting a smartphone to a wireless speaker.
+
+**Applications:**
+- LANs are used in offices for sharing files and printers.
+- WANs like the internet are used for global communication and data sharing.
+- MANs connect city-wide resources like public Wi-Fi.
+- PANs connect personal devices like smartphones to earbuds.
+
+---
+
+### **Topologies: Types and Problems**
+
+---
+
+#### **1. Types of Network Topologies:**
+- **Bus Topology**: All devices are connected to a single central cable (the bus).
+  - **Problem**: If the central bus fails, the entire network goes down.
+  
+- **Star Topology**: All devices are connected to a central hub or switch.
+  - **Problem**: If the central hub fails, no communication happens between devices.
+  
+- **Ring Topology**: Devices are connected in a circle, with data traveling in one direction.
+  - **Problem**: If any one device or connection fails, the whole network is disrupted.
+  
+- **Mesh Topology**: Every device is connected to every other device.
+  - **Problem**: Expensive and complex to install and maintain, especially for large networks.
+
+- **Hybrid Topology**: A combination of two or more topologies.
+
+---
+
+### **Protocol Architecture**
+
+---
+
+#### **1. Need for Protocol Architecture:**
+In networking, protocol architecture is essential because it provides a structured way to design and understand how data communication happens. A protocol architecture breaks down the complex process of communication into layers, where each layer performs a specific task and interacts with the layer directly above and below it.
+
+**Example:**  
+In the case of sending an email, the protocol architecture ensures that the data is packaged, sent, and delivered reliably, no matter what devices or network technologies are involved. The **TCP/IP protocol suite** is an example of such architecture, dividing tasks into layers like network access, transport, and application.
+
+---
+
+#### **2. TCP/IP Protocol Architecture:**
+TCP/IP is the foundational protocol architecture of the internet. It consists of four layers:
+
+- **Application Layer**: Deals with user-facing applications like web browsers and email clients.
+- **Transport Layer**: Ensures data is sent reliably (using TCP) or quickly (using UDP).
+- **Internet Layer**: Manages addressing and routing through the use of IP addresses.
+- **Network Access Layer**: Handles physical data transmission between devices.
+
+---
+
+### **OSI Model vs TCP/IP Model**
+
+---
+
+#### **1. OSI Model (Open Systems Interconnection):**
+The OSI model is a 7-layer reference model designed to standardize communication functions. These layers are:
+
+1. **Physical Layer**: Transmits raw bit streams over a physical medium.
+2. **Data Link Layer**: Establishes links between directly connected nodes.
+3. **Network Layer**: Handles routing and forwarding.
+4. **Transport Layer**: Ensures reliable data transmission.
+5. **Session Layer**: Manages sessions between applications.
+6. **Presentation Layer**: Translates data formats (e.g., encryption).
+7. **Application Layer**: Interfaces with the application software.
+
+#### **2. Differences between OSI and TCP/IP Models:**
+
+| **Aspect**                | **OSI Model**                          | **TCP/IP Model**                        |
+|---------------------------|----------------------------------------|-----------------------------------------|
+| **Layers**                 | 7                                      | 4                                       |
+| **Concept**                | A reference model, more theoretical    | Practical and used in real networks     |
+| **Layer Functions**        | More defined, each layer has a unique role | Some layers in TCP/IP perform multiple roles (e.g., Network + Data Link in OSI = Network Access in TCP/IP) |
+| **Use in Real World**      | Rarely used in practice                | Used as the foundation of the internet  |
+
+---
+
+### **Scenario-Based Questions**
+
+1. **Scenario 1**:  
+   You are working in a large office where all computers are connected to the same printer, but suddenly no one can print. What could be the issue if your office uses **Bus Topology**?
+
+   **Answer**: If your office uses bus topology, it could mean that the central bus cable has been disconnected or is malfunctioning. Since all devices depend on this single cable, any failure would disrupt the entire network.
+
+2. **Scenario 2**:  
+   You are sending a video file from your laptop to your friend via Bluetooth, but the transfer is slow. What type of network are you using, and why might the speed be slow?
+
+   **Answer**: You are using a **Personal Area Network (PAN)**. The speed might be slow because Bluetooth generally has lower data transfer rates compared to other technologies like Wi-Fi, which is more suitable for larger files.
+
+3. **Scenario 3**:  
+   A company needs to expand its network to several offices across the country. What type of network would you recommend, and why?
+
+   **Answer**: A **Wide Area Network (WAN)** is the best option because it can connect networks over long distances, enabling communication and data sharing between the company’s offices in different cities.
+
+---
+
+This concludes the overview of communication models, networks, and protocols in simple terms.
+[18/09/24, 5:57:09 PM] Joel💲: ### 1. **Components/Key Elements of Data**
+Data refers to any information that is processed or stored by a computer. The key elements of data include:
+
+- **Bits and Bytes**: The smallest unit of data is a bit (0 or 1). Eight bits form a byte, which can represent a character.
+- **Files**: Groups of data stored together on a computer.
+- **Packets**: Data is divided into packets for transmission over a network.
+- **Protocols**: Rules that govern how data is transmitted and received.
+
+### 2. **Data Communication Model**
+The data communication model explains how data is transferred between two or more devices. It involves:
+
+- **Sender**: The device that sends the data.
+- **Receiver**: The device that receives the data.
+- **Medium**: The channel through which the data travels (e.g., cables, wireless signals).
+- **Message**: The actual data being sent.
+- **Protocol**: The set of rules that ensures successful communication between devices.
+
+### 3. **Topology and Its Types**
+Network topology refers to the arrangement of different elements (nodes) in a computer network. The main types are:
+
+- **Bus Topology**: All devices share a single communication line.
+- **Star Topology**: All devices are connected to a central hub.
+- **Ring Topology**: Devices are connected in a circular manner.
+- **Mesh Topology**: Every device is connected to every other device.
+- **Tree Topology**: A combination of star and bus topologies.
+
+### 4. **Network Types**
+Networks are categorized based on their size and geographic reach:
+
+- **LAN (Local Area Network)**: A network that covers a small area like a single building.
+- **WAN (Wide Area Network)**: A network that covers a large area, such as a city or even worldwide.
+- **MAN (Metropolitan Area Network)**: A network that covers a larger area than LAN but smaller than WAN, like a city.
+- **PAN (Personal Area Network)**: A very small network for personal devices, like connecting a smartphone to a computer.
+
+### 5. **Internet Architecture**
+The internet architecture refers to the structure of the global system of interconnected networks. It involves:
+
+- **End Systems**: Devices like computers, smartphones, etc.
+- **Network Core**: Routers and switches that forward data.
+- **Protocols**: Rules that ensure data is transferred correctly, like HTTP, FTP, etc.
+- **ISPs (Internet Service Providers)**: Companies that provide access to the internet.
+
+### 6. **TCP/IP Model**
+The TCP/IP model is a set of protocols that define how data should be transmitted over the internet. It has four layers:
+
+1. **Application Layer**: Deals with application services (e.g., HTTP for web browsing).
+2. **Transport Layer**: Ensures data is delivered error-free (e.g., TCP, UDP).
+3. **Internet Layer**: Routes data from source to destination (e.g., IP protocol).
+4. **Network Access Layer**: Handles the physical transmission of data.
+
+### 7. **OSI Model**
+The OSI (Open Systems Interconnection) model is a conceptual framework used to understand network interactions in seven layers:
+
+1. **Physical Layer**: Deals with the physical connection.
+2. **Data Link Layer**: Handles error detection and correction.
+3. **Network Layer**: Responsible for routing.
+4. **Transport Layer**: Ensures reliable data transfer.
+5. **Session Layer**: Manages sessions between applications.
+6. **Presentation Layer**: Translates data into a readable format.
+7. **Application Layer**: Interfaces with software applications.
+
+### 8. **Comparison Between OSI and TCP/IP Models**
+- **Number of Layers**: OSI has 7 layers, TCP/IP has 4 layers.
+- **Use**: OSI is a theoretical model, while TCP/IP is used in real networks.
+- **Layer Functions**: OSI model layers are more specific, while TCP/IP layers combine similar functions (e.g., the OSI application, presentation, and session layers are combined into one in TCP/IP).
+-
+[18/09/24, 5:58:12 PM] Joel💲: .
+[18/09/24, 5:59:51 PM] Plain Akshay Gitam 🏫: Guided and Unguided Mediums
+
+Guided Medium
+
+Characteristics:
+In a guided medium, signals (like electrical or optical) are transmitted through a specific path (a physical medium) such as a wire, fiber optic cable, or waveguide.
+
+Types:
+
+1. Twisted Pair Cable: Used in telephone lines and local area networks (LANs). It consists of two copper wires twisted together to reduce interference.
+
+
+2. Coaxial Cable: Used for cable TV and internet. It has a single copper wire core surrounded by insulation and a metallic shield.
+
+
+3. Optical Fiber: Used for long-distance communication and high-speed data transfer. It uses light to transmit data and is resistant to interference.
+
+
+
+Applications:
+
+Telephone systems use twisted pair cables to carry voice signals.
+
+Coaxial cables are used in TV connections.
+
+Fiber optics are used in internet services like FTTH (Fiber To The Home).
+
+
+Advantages:
+
+Less signal interference (especially in optical fibers).
+
+Secure transmission (difficult to tap into).
+
+High data transmission speeds (especially with fiber optics).
+
+
+
+
+---
+
+Unguided Medium
+
+Characteristics:
+In an unguided medium, signals are transmitted without a physical pathway, typically through air or space, using electromagnetic waves like radio waves, microwaves, or infrared.
+
+Types:
+
+1. Radio Waves: Used for broadcasting TV and radio signals, and for wireless communication like Wi-Fi.
+
+
+2. Microwaves: Used in satellite communications, and in point-to-point communication systems like telephone networks.
+
+
+3. Infrared: Used in remote controls, wireless keyboards, and short-range communication.
+
+
+
+Applications:
+
+Wi-Fi and Bluetooth use radio waves for wireless communication.
+
+Satellites use microwaves to send signals over long distances.
+
+Infrared is used in TV remote controls and short-range communication between devices.
+
+
+Advantages:
+
+Easier to install (no physical cables).
+
+Can cover a wide area (e.g., satellites covering entire regions).
+
+Flexible and mobile (e.g., Wi-Fi, Bluetooth).
+
+
+
+
+---
+
+Scenario-based Questions:
+
+1. Scenario 1: High-speed internet access in a large office building.
+
+Which medium is best and why?
+Fiber optics (guided medium) is ideal because it offers high-speed, long-distance data transmission with minimal interference, making it perfect for handling multiple users in a large office.
+
+
+
+2. Scenario 2: Setting up wireless communication for devices like printers and computers in a small office.
+
+Which medium would you choose and why?
+Radio waves (unguided medium, such as Wi-Fi) would be best for wireless communication between devices, allowing flexibility and mobility without the need for physical connections.
+
+
+
+3. Scenario 3: Sending TV signals across long distances without physical cables.
+
+Which medium would be suitable?
+Microwaves (unguided medium) via satellites or long-range broadcasting are appropriate for long-distance TV signal transmission, as they can travel vast distances without cables.
+
+
+
+4. Scenario 4: Connecting two devices in a room without using cables.
+
+Which medium would you choose?
+Infrared (unguided medium) can be used, especially if it's for short-range communication like controlling a TV with a remote control.
+
+
+
+
+
+---
+
+In summary, guided mediums use physical cables to transmit signals and are best for stable, high-speed communication. Unguided mediums use wireless technology and are more flexible but can be affected by interference or distance limitations.
+[18/09/24, 6:38:00 PM] Joel💲: Transmission impairments- types and problems
+[18/09/24, 6:38:26 PM] Joel💲: Channel capacity- explanation & problems
+[18/09/24, 6:38:29 PM] Joel💲: 2.
+[18/09/24, 6:38:32 PM] Joel💲: 3.
+[18/09/24, 6:38:39 PM] Joel💲: Answers please 🥺😭
+[18/09/24, 6:40:54 PM] Plain Akshay Gitam 🏫: bhaiii
+[18/09/24, 6:41:11 PM] Plain Akshay Gitam 🏫: mein 1st cpt hi start nhi kiya abhi tak
+[18/09/24, 6:41:17 PM] Plain Akshay Gitam 🏫: 🥲
+[18/09/24, 6:42:56 PM] Joel💲: Tu bej vo answers
+[18/09/24, 6:42:59 PM] Joel💲: Jaldi
+[18/09/24, 6:47:10 PM] Plain Akshay Gitam 🏫: ruk
+[18/09/24, 6:51:09 PM] Plain Akshay Gitam 🏫: Transmission impairments refer to issues that can affect the quality of communication or data transmission. Here are some common types and problems:
+
+1. Noise: Unwanted signals or interference that distort or mask the original signal. This can come from various sources like electrical equipment or environmental factors.
+
+
+2. Attenuation: The loss of signal strength as it travels through a medium, making it weaker and potentially harder to understand or decode.
+
+
+3. Distortion: Alteration of the signal’s original shape or characteristics, which can affect the quality and clarity of the transmitted data.
+
+
+4. Delay: The time it takes for a signal to travel from the sender to the receiver. Long delays can cause synchronization issues, especially in real-time communications.
+
+
+5. Jitter: Variability in the timing of signal delivery, which can cause problems in applications that require consistent timing, like video calls or online gaming.
+
+
+6. Interference: When signals from different sources overlap or disrupt each other, causing errors or degradation in the communication.
+
+
+
+These impairments can affect everything from phone calls to internet connections, leading to poor quality or loss of data.
+[18/09/24, 6:54:21 PM] Plain Akshay Gitam 🏫: Channel capacity refers to the maximum amount of data a communication channel (like a network cable or wireless connection) can transmit in a certain amount of time. It is usually measured in bits per second (bps). The higher the channel capacity, the more information can be sent quickly and efficiently.
+
+Key factors and problems related to channel capacity:
+
+1. Bandwidth: This is the range of frequencies the channel can use to send data. More bandwidth allows the channel to send more data at once, increasing capacity.
+
+
+2. Noise: Unwanted signals (noise) can interfere with the transmitted data, reducing the amount of usable information and lowering the effective capacity of the channel.
+
+
+3. Interference: Signals from other sources can overlap or interfere with the transmission, causing data errors and reducing the capacity.
+
+
+4. Signal Strength: If the signal weakens over distance or due to obstacles, it can reduce the clarity of the transmission, lowering the channel's capacity.
+
+
+5. Latency: Delays in signal transmission can cause problems in real-time communication, even if the channel has a high capacity.
+
+
+
+In simple terms, the channel capacity defines how fast and reliably data can travel from one point to another, but various problems like noise and interference can limit its effectiveness.
+‎[18/09/24, 6:58:28 PM] Joel💲: ‎image omitted
+[18/09/24, 7:00:35 PM] Joel💲: .
+[18/09/24, 7:01:21 PM] Joel💲: Identify different types of noise and show the effect of noise on a 
+digital signal.
+[18/09/24, 7:04:55 PM] Plain Akshay Gitam 🏫: Noise is any unwanted signal that interferes with the original message during transmission. It can distort or corrupt the data. Here are the main types of noise and how they affect a digital signal:
+
+Types of Noise:
+
+1. Thermal Noise: Caused by the random movement of electrons in electronic devices due to heat. It adds random static to the signal, making it harder to detect the original data clearly.
+
+
+2. Intermodulation Noise: Happens when two or more signals overlap and create new unwanted signals, leading to confusion in the transmission.
+
+
+3. Crosstalk: Occurs when signals from nearby communication channels interfere with each other, causing parts of one signal to mix with another.
+
+
+4. Impulse Noise: Short bursts of high energy, often caused by electrical equipment, lightning, or switches. These bursts can cause sudden errors in a digital signal.
+
+
+5. Atmospheric Noise: Caused by natural events, such as lightning or solar activity. It can disrupt wireless signals, especially over long distances.
+
+
+6. Man-made Noise: Produced by human activities, such as motors, power lines, or household appliances. It can interfere with both wired and wireless communication.
+
+
+
+Effect of Noise on a Digital Signal:
+
+A digital signal is made up of 0s and 1s. When noise affects this signal:
+
+It can cause bit errors, meaning a 0 might be mistakenly received as a 1, or a 1 as a 0.
+
+Impulse noise can cause sudden spikes in the signal, leading to the loss of whole data packets.
+
+Crosstalk or intermodulation noise can distort the signal, making it hard to separate the original data from the noise.
+
+
+The overall effect is a decrease in the quality and accuracy of the communication, leading to errors, slower data rates, and sometimes the need to resend information.
+[18/09/24, 7:18:26 PM] Plain Akshay Gitam 🏫: Bhai be
+[18/09/24, 7:18:34 PM] Plain Akshay Gitam 🏫: Communication model bhej
+[18/09/24, 7:18:56 PM] Joel💲: Chal be
+[18/09/24, 7:19:46 PM] Joel💲: ‎You deleted this message.
+[18/09/24, 7:20:18 PM] Joel💲: Padha na
+[18/09/24, 7:20:35 PM] Joel💲: .
+‎[18/09/24, 7:21:39 PM] Joel💲: ‎image omitted
+‎[18/09/24, 7:22:23 PM] Joel💲: ‎image omitted
+‎[18/09/24, 7:22:55 PM] Joel💲: ‎image omitted
+‎[18/09/24, 7:23:09 PM] Joel💲: ‎image omitted
+‎[18/09/24, 7:23:28 PM] Joel💲: ‎image omitted
+‎[18/09/24, 7:24:09 PM] Joel💲: ‎image omitted
+[18/09/24, 7:58:22 PM] Joel💲: Send environment studies answers
+[18/09/24, 8:04:53 PM] Plain Akshay Gitam 🏫: 01100110011
+[18/09/24, 8:05:31 PM] Joel💲: Be
+[18/09/24, 9:01:51 PM] Joel💲: .
+[18/09/24, 9:02:16 PM] Plain Akshay Gitam 🏫: Nhi kiye koi bhi
+[18/09/24, 9:02:30 PM] Joel💲: Karo bol phir
+[18/09/24, 9:03:20 PM] Plain Akshay Gitam 🏫: Web open nhi hora
+[18/09/24, 9:04:18 PM] Joel💲: Be
+[18/09/24, 9:04:22 PM] Joel💲: Hora be
+[18/09/24, 9:04:27 PM] Joel💲: Sale
+[18/09/24, 9:04:54 PM] Plain Akshay Gitam 🏫: Toh tu kar
+[18/09/24, 9:04:57 PM] Plain Akshay Gitam 🏫: Mujhe bhej
+[18/09/24, 9:05:23 PM] Joel💲: Ja be
+[18/09/24, 9:05:25 PM] Plain Akshay Gitam 🏫: Kya hua be varma?
+‎[18/09/24, 9:05:37 PM] Joel💲: ‎image omitted
+‎[18/09/24, 9:05:38 PM] Joel💲: ‎image omitted
+[18/09/24, 9:05:44 PM] Joel💲: System of equations
+[18/09/24, 9:05:47 PM] Plain Akshay Gitam 🏫: Call karta bolke nhi kiya na
+[18/09/24, 9:05:58 PM] Joel💲: Vo send Kara be
+[18/09/24, 9:06:16 PM] Plain Akshay Gitam 🏫: Tu jayinge bola na phir
+[18/09/24, 9:07:08 PM] Joel💲: Vo dc patha kate ‎<This message was edited>
+[18/09/24, 9:12:33 PM] Plain Akshay Gitam 🏫: Haa
+[18/09/24, 9:12:44 PM] Plain Akshay Gitam 🏫: Phir kya karna ba
+[18/09/24, 9:12:59 PM] Plain Akshay Gitam 🏫: Linear algebra? 🥲
+[18/09/24, 9:13:15 PM] Joel💲: Padna beta
+[18/09/24, 9:13:26 PM] Joel💲: Pade to hai zindagi mei
+[18/09/24, 9:13:51 PM] Plain Akshay Gitam 🏫: Zindagi mei?👀
+[18/09/24, 9:14:16 PM] Joel💲: Hmm
+[18/09/24, 9:14:35 PM] Plain Akshay Gitam 🏫: Kya bolya toh ek baar padh🙄
+[18/09/24, 9:14:56 PM] Joel💲: Kuch nahi
+[18/09/24, 9:14:58 PM] Joel💲: Padh
+[18/09/24, 9:15:05 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[18/09/24, 9:15:33 PM] Plain Akshay Gitam 🏫: Kon padhte be
+[18/09/24, 9:15:55 PM] Joel💲: 💨
+[18/09/24, 9:16:10 PM] Plain Akshay Gitam 🏫: 🌪️
+[18/09/24, 9:16:27 PM] Plain Akshay Gitam 🏫: Thik hai be
+[18/09/24, 9:16:31 PM] Plain Akshay Gitam 🏫: Gn
+[18/09/24, 9:16:46 PM] Joel💲: Be linear algebra
+[18/09/24, 9:16:49 PM] Joel💲: Padhru ‎<This message was edited>
+[18/09/24, 9:17:03 PM] Plain Akshay Gitam 🏫: Padh ba padh
+[18/09/24, 9:17:08 PM] Plain Akshay Gitam 🏫: 🥲..
+[18/09/24, 9:17:08 PM] Joel💲: Hmm
+[18/09/24, 9:17:15 PM] Plain Akshay Gitam 🏫: All the best 👍🏻
+[18/09/24, 9:17:23 PM] Plain Akshay Gitam 🏫: Kal tu hi batana dekh
+[18/09/24, 9:18:53 PM] Joel💲: Hmm
+‎[20/09/24, 12:27:40 AM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[20/09/24, 12:27:40 AM] Plain Akshay Gitam 🏫: ‎image omitted
+[20/09/24, 7:08:41 AM] Joel💲: What and data structure
+[20/09/24, 7:08:50 AM] Joel💲: And their types
+[20/09/24, 7:09:04 AM] Joel💲: Stack and queue definitions
+[20/09/24, 7:16:57 AM] Plain Akshay Gitam 🏫: A data structure is a way of organizing, managing, and storing data so that it can be accessed and modified efficiently. Data structures are essential in computer science because they enable efficient algorithms to solve problems by providing ways to manage data effectively.
+
+Types of Data Structures:
+
+1. Primitive Data Structures: These are the basic structures that directly operate upon the machine instructions. Examples include:
+
+Integer
+
+Float
+
+Character
+
+Boolean
+
+
+
+2. Non-Primitive Data Structures: These are more complex data structures derived from primitive ones. They are divided into two categories:
+
+a. Linear Data Structures: In these structures, elements are stored in a linear or sequential order. Examples include:
+
+Array: A collection of elements identified by index or key.
+
+Linked List: A sequence of elements, where each element points to the next one.
+
+Stack: A last-in, first-out (LIFO) structure, where the last element added is the first one removed.
+
+Queue: A first-in, first-out (FIFO) structure, where the first element added is the first one removed.
+
+
+b. Non-Linear Data Structures: These structures do not store elements in a sequential manner. Examples include:
+
+Tree: A hierarchical structure with nodes connected by edges, such as binary trees or AVL trees.
+
+Graph: A collection of nodes (vertices) connected by edges, which can be directed or undirected.
+
+Heap: A special tree-based structure that satisfies the heap property (max-heap or min-heap). ‎<This message was edited>
+[20/09/24, 7:21:03 AM] Plain Akshay Gitam 🏫: A stack is a data structure where elements are added and removed in a "Last In, First Out" (LIFO) order. This means the last element added is the first one to be removed.
+
+A queue is a data structure where elements are added and removed in a "First In, First Out" (FIFO) order. This means the first element added is the first one to be removed.
+‎[20/09/24, 7:32:06 AM] Joel💲: ‎image omitted
+[20/09/24, 7:48:48 AM] Joel💲: https://youtu.be/vXPL6UavUeA?si=zKhWU8gOR2qyNZQr
+[20/09/24, 7:48:58 AM] Joel💲: Ye correct hai na? Dek jaldi
+[20/09/24, 8:34:38 AM] Plain Akshay Gitam 🏫: Wo hi padha mein bhii
+[20/09/24, 8:36:46 AM] Joel💲: Ook
+[20/09/24, 8:36:57 AM] Joel💲: Correct hai na
+[22/09/24, 2:47:00 PM] Plain Akshay Gitam 🏫: Bhaii..
+[22/09/24, 2:48:19 PM] Plain Akshay Gitam 🏫: Guitar 🎸 leke aa sakta toh leke aa na ..!!
+[22/09/24, 3:15:33 PM] Joel💲: Hmm
+‎[24/09/24, 11:11:11 AM] Joel💲: ‎image omitted
+‎[24/09/24, 11:11:28 AM] Joel💲: ‎image omitted
+‎[24/09/24, 11:11:38 AM] Joel💲: ‎image omitted
+‎[24/09/24, 1:12:06 PM] Plain Akshay Gitam 🏫: Evaluation of Postfix.pdf • ‎4 pages ‎document omitted
+‎[24/09/24, 1:12:07 PM] Plain Akshay Gitam 🏫: Implementation of Queue using Array.pdf • ‎6 pages ‎document omitted
+‎[24/09/24, 1:12:07 PM] Plain Akshay Gitam 🏫: Implementation of Stack using Array.pdf • ‎6 pages ‎document omitted
+‎[24/09/24, 1:12:08 PM] Plain Akshay Gitam 🏫: Implementation of Infix to Postfix.pdf • ‎6 pages ‎document omitted
+[25/09/24, 2:42:34 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[25/09/24, 2:42:47 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+[25/09/24, 2:43:32 PM] Plain Akshay Gitam 🏫: ‎This message was deleted.
+‎[25/09/24, 2:49:00 PM] Plain Akshay Gitam 🏫: ‎image omitted
+‎[25/09/24, 8:37:14 PM] Plain Akshay Gitam 🏫: ‎image omitted
